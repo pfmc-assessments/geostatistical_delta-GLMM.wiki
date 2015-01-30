@@ -2,6 +2,13 @@ The SSC has approved use of the geostatistical delta-GLMM for use when estimatin
 
 When using the SpatialDeltaGLMM package for estimating abundance indices for this purpose, I recommend:
 
+That the analyst use the latest official release of the software, rather than the development version, i.e., by clicking on the [release tab](https://github.com/nwfsc-assess/geostatistical_delta-GLMM/releases), and then installing the latest release:
+
+    # Install and load devtools package
+    devtools::install_github("nwfsc-assess/geostatistical_delta-GLMM", ref="3.2.0")
+
+The analyst should then reference this release number in any documentation, and should properly cite the appropriate references from the main page (depending upon the usage of ECE options, vessel effects, etc.).
+
 That analysts use as a default the following configuration: 
 * 1000 polygons in the piecewise constant approximation, i.e., n_x=1000
 * Vessel-year effects turned on, and vessel effects turned off, i.e., VesselConfig = c("Vessel"=0, "VesselYear"=1)
@@ -21,7 +28,6 @@ For each model, the analyst should also check for evidence of goodness of fit.  
 
 That the analyst run the geostatistical delta-GLMM with different settings for the distribution of residual error.  Any of these models that have converged (and possibly that pass some goodness-of-fit inspection) could then be selected among using AIC.
 * Specifically, I recommend gamma and lognormal models, plus the gamma-ECE and lognormal-ECE models for species where there is either biological evidence of schooling, or poor fit to the QQ plot, i.e., ObsModel = {1,2,11,12}
-
 
 
 
