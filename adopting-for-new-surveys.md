@@ -4,7 +4,9 @@ However, there are several necessary steps to adapt this tool to a new survey:
 
 1. Please work through the [West Coast example](https://github.com/nwfsc-assess/geostatistical_delta-GLMM/blob/master/examples/NWFSC_shelf-slope_data--simple.R) using Data_Set="Sim" to familiarize yourself with the relevant functions.  Also please read the [glossary](https://github.com/nwfsc-assess/geostatistical_delta-GLMM/wiki/Glossary) to understand the terminology used in the software and wiki.
 
-2. Figure out how to modify "Data_Fn" to generate the tagged-list of data inputs for TMB.  
+2. Obtain necessary data. Please read [Data for new regions](https://github.com/nwfsc-assess/geostatistical_delta-GLMM/wiki/Data-for-new-regions) for details
+
+3. Figure out how to modify "Data_Fn" to generate the tagged-list of data inputs for TMB.  
 
 *Variables ending in "_i" (i.e., a_i, b_i, v_i, s_i, and t_i) are necessary for every observation i in your survey.
 
