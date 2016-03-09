@@ -2,7 +2,7 @@ The geostatistical index standardization model, and the software to implement it
 
 However, there are several necessary steps to adapt this tool to a new survey:
 
-1. Please work through the [West Coast example](https://github.com/nwfsc-assess/geostatistical_delta-GLMM/blob/master/examples/NWFSC_shelf-slope_data--simple.R) using Data_Set="Sim" to familiarize yourself with the relevant functions.  Also please read the [glossary](https://github.com/nwfsc-assess/geostatistical_delta-GLMM/wiki/Glossary) to understand the terminology used in the software and wiki.
+1. Please read the [glossary](https://github.com/nwfsc-assess/geostatistical_delta-GLMM/wiki/Glossary) to understand the terminology used in the software and wiki.
 
 2. Obtain necessary data. Please read [Data for new regions](https://github.com/nwfsc-assess/geostatistical_delta-GLMM/wiki/Data-for-new-regions) for details
 
