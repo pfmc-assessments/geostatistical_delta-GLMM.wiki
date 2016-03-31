@@ -5,12 +5,12 @@
 * If it increases/decreases the proportion of fish caught within the area swept, then its a "catchability variable" 
 * See [Glossary](https://github.com/nwfsc-assess/geostatistical_delta-GLMM/wiki/glossary) for more details
 
-## If its a "catchability variable", then adding it is easy!
+## If it's a "catchability variable", then adding it is easy!
 * Just change Q_ik in the input to Data_Fn()
 * Q_ik should have rows equal to the number of observation, and columns equal to the number of catchability variables that you want to include
 * For example, if you have a data set with two gears (and data to estimate the ratio of catchability between the two), then Q_ik should be a design matrix have 1 column, with 0 for the reference gear, and 1 for the different gear.  It can be calculated by using the function vector_to_design_matrix(), but removing one of the columns. 
 
-## If its a "density variable", then it takes a bit more work
+## If it's a "density variable", then it takes a bit more work
 * It depends on whether its constant over time, or varies for each time period
 
 #### If the covariate is constant over time...
