@@ -8,5 +8,6 @@ Overview of wiki:
 * [Adopting for new surveys](https://github.com/nwfsc-assess/geostatistical_delta-GLMM/wiki/adopting-for-new-surveys) -- a description of necessary steps to adopt this tool for fishery surveys in other regions
 * [Relevant literature](https://github.com/nwfsc-assess/geostatistical_delta-GLMM/wiki/literature) -- a list of papers that may be relevant when using or interpreting the tool.
 * [Interpreting outputs](https://github.com/nwfsc-assess/geostatistical_delta-GLMM/wiki/Interpreting-outputs) -- a description of outputs from the model
+* [Adding covariates to a model](https://github.com/nwfsc-assess/geostatistical_delta-GLMM/wiki/Adding-new-covariates) -- A guide to adding covariates to a model
 
 
