@@ -6,4 +6,7 @@ I would love to keep track of stock assessments that either used or explored usi
 2. Darkblotched rockfish, California Current, 2015 ([link here](http://www.pcouncil.org/wp-content/uploads/2016/04/Darkblotched_2015_Assessment_Final.pdf))
 3. Dusky rockfish, Gulf of Alaska, 2015 ([link here](http://www.afsc.noaa.gov/refm/stocks/plan_team/GOAdusky.pdf))
 
-### Explored:
+### Explored and documented in report
+
+### Explored informally (e.g., to cite as "personal communication")
+1.  Gulf of Maine shrimp (Jie Cao and Yong Chen)
