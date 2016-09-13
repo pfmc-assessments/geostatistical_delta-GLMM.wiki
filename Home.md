@@ -2,6 +2,7 @@ Welcome to the homepage of the wiki for the Geostatistical Delta-Generalized Lin
 
 Overview of wiki:
 * [main page](https://github.com/nwfsc-assess/geostatistical_delta-GLMM) -- provides background information, installation instructions, and recommended readings.
+* [Frequently asked questions](https://github.com/nwfsc-assess/geostatistical_delta-GLMM/wiki/FAQ) -- Living document for answers to frequent questions (feel free to edit)
 * [West Coast Guidelines](https://github.com/nwfsc-assess/geostatistical_delta-GLMM/wiki/West-Coast-Guidelines) -- a living document explaining suggested use for the 2015 analysis of data from the West Coast Groundfish Bottom Trawl Survey.
 * [Glossary](https://github.com/nwfsc-assess/geostatistical_delta-GLMM/wiki/Glossary) -- a list of terms that are used on the GitHub and/or R package help documentation.
 * [Necessary data for adding a new survey](https://github.com/nwfsc-assess/geostatistical_delta-GLMM/wiki/Data-for-new-regions) -- a description of necessary data to adopt this tool for fishery surveys in other regions
