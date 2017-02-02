@@ -18,6 +18,7 @@ Confirm that TMB is working by running a simple TMB example, by cut-pasting the 
 # Simulate data
 ######################
 
+set.seed(1)
 Factor = rep( 1:10, each=10)
 Z = rnorm( length(unique(Factor)), mean=0, sd=1)
 
@@ -48,4 +49,5 @@ Obj = MakeADFun(data=Data, parameters=Parameters, random=Random)  #
 
 # Check that TMB is working
 Obj$fn( Obj$par )
+# Answer should be "313.4137"
 ```
