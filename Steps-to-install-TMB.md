@@ -9,7 +9,7 @@ If using a Windows machine, install a *matching* version of Rtools
 * During installation, please check box to ensure that Rtools is added to your PATH
 * It is not necessary to install Rtools if using an apple or Linux operating system
 
-Install TMB from CRAN using `install.packages(“TMB”)` in the R terminal
+Install TMB from CRAN using `install.packages("TMB")` in the R terminal
 
 Confirm that TMB is working by running a simple TMB example, by cut-pasting the following text into your R terminal:
 
