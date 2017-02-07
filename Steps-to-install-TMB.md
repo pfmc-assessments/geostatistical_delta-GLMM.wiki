@@ -16,7 +16,7 @@ Confirm that TMB is working by running a simple TMB example, by cut-pasting the 
 
 ```R
 ######################
-# Simulate data
+# Simulate data for a linear mixed model with random intercepts
 ######################
 
 set.seed(1)
