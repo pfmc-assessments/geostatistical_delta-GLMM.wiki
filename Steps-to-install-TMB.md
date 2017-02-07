@@ -8,6 +8,7 @@ If using a Windows machine, install a *matching* version of Rtools
 * For example, R v3.2.2 requires Rtools33
 * During installation, please check box to ensure that Rtools is added to your PATH
 * It is not necessary to install Rtools if using an apple or Linux operating system
+* On a government machine, this will require admin privileges, and will probably require working with your IT department (and they can often do this remotely)
 
 Install TMB from CRAN using `install.packages("TMB")` in the R terminal
 
