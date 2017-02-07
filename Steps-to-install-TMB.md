@@ -1,18 +1,18 @@
 To install TMB, please use the following steps:
 =============
 
-Install a recent version of R (JTT currently uses 3.2.2)
+1.  Install a recent version of R (JTT currently uses 3.2.2)
 
-If using a Windows machine, install a *matching* version of Rtools
-* Available at https://cran.r-project.org/bin/windows/Rtools/
-* For example, R v3.2.2 requires Rtools33
-* During installation, please check box to ensure that Rtools is added to your PATH
-* It is not necessary to install Rtools if using an apple or Linux operating system
-* On a government machine, this will require admin privileges, and will probably require working with your IT department (and they can often do this remotely)
+2.  If using a Windows machine, install a *matching* version of Rtools
+    + Available at https://cran.r-project.org/bin/windows/Rtools/
+    + For example, R v3.2.2 requires Rtools33
+    + During installation, please check box to ensure that Rtools is added to your PATH
+    + It is not necessary to install Rtools if using an apple or Linux operating system
+    + On a government machine, this will require admin privileges, and will probably require working with your IT department (and they can often do this remotely)
 
-Install TMB from CRAN using `install.packages("TMB")` in the R terminal
+1.  Install TMB from CRAN using `install.packages("TMB")` in the R terminal
 
-Confirm that TMB is working by running a simple TMB example, by cut-pasting the following text into your R terminal:
+1.  Confirm that TMB is working by running a simple TMB example, by cut-pasting the following text into your R terminal:
 
 ```R
 ######################
