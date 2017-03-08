@@ -50,5 +50,6 @@ Obj = MakeADFun(data=Data, parameters=Parameters, random=Random)  #
 
 # Check that TMB is working
 Obj$fn( Obj$par )
-# Answer should be "313.4137"
 ```
+
+You should have gotten `313.4137` in your R terminal.  If you did not, TMB is not working properly.  The most frequent error is a warning message in the `compile( paste0(Version,".cpp") )` line, when a message is displayed that ends with `Status 127`.  This error message indicates that TMB was unable to find a C++ compiler, probably because Rtools was not installed properly.
