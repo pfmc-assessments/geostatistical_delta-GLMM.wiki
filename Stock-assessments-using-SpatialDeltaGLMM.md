@@ -12,7 +12,7 @@ I would love to keep track of stock assessments that either used or explored usi
 8. Pacific Ocean perch, Pacific FMC, 2017 (no link yet)
 
 ### Explored and documented in assessment report
-1. Walleye pollock in Eastern Bering Sea, Pacific FMC ([link here](https://www.afsc.noaa.gov/refm/stocks/plan_team/EBSPollock.pdf))
+1. Walleye pollock in Eastern Bering Sea, Pacific FMC, 2016 ([link here](https://www.afsc.noaa.gov/refm/stocks/plan_team/EBSPollock.pdf))
 
 ### Explored informally (e.g., to cite as "personal communication")
 1.  Gulf of Maine shrimp (Jie Cao and Yong Chen)
