@@ -14,6 +14,7 @@ I would love to keep track of stock assessments that either used or explored usi
 ### Explored and documented in assessment report
 1. Walleye pollock in Eastern Bering Sea, Pacific FMC, 2016 ([link here](https://www.afsc.noaa.gov/refm/stocks/plan_team/EBSPollock.pdf))
 2. Alaska Ecosystem Status Report (8 contributions), NPFMC, 2017 (Yasumiishi)
+3. Hake complex in South Africa (2 species), , 2017 ([link here](https://drupalupload.uct.ac.za/maram/Documents/pub/2017/IWS%202017/MARAM_IWS_2017_Hake_P8.pdf))
 
 ### Explored informally (e.g., to cite as "personal communication")
 1.  Gulf of Maine shrimp (Jie Cao and Yong Chen)
