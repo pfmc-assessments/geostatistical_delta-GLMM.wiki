@@ -4,7 +4,7 @@ I would love to keep track of stock assessments that either used or explored usi
 ### Used and documented as base case for a stock assessment
 1. Canary rockfish, Pacific FMC, 2015 ([link here](http://www.pcouncil.org/wp-content/uploads/2015/05/D8_Att1_Canary_2015_FULL-E-Only_JUN2015BB.pdf))
 2. Darkblotched rockfish, Pacific FMC, 2015 ([link here](http://www.pcouncil.org/wp-content/uploads/2016/04/Darkblotched_2015_Assessment_Final.pdf))
-3. Dusky rockfish, North Pacific FMC, 2015 ([link here](http://www.afsc.noaa.gov/refm/stocks/plan_team/GOAdusky.pdf))
+3. Dusky rockfish, North Pacific FMC, 2015 ([link here](https://www.afsc.noaa.gov/REFM/Docs/2015/GOAdusky.pdf))
 4. Lingcod, Pacific FMC, 2017 (no link yet)
 5. Yellowtail rockfish, Pacific FMC, 2017 (no link yet)
 6. California Scorpionfish, Pacific FMC, 2017 (no link yet)
