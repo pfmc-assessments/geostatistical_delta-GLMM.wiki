@@ -24,7 +24,13 @@ I would love to keep track of stock assessments, reports, and papers that either
 
 Cao, J., Thorson, J. T., Richards, R. A., & Chen, Y. (2017). Spatiotemporal index standardization improves the stock assessment of northern shrimp in the Gulf of Maine. Canadian Journal of Fisheries and Aquatic Sciences, 74(11), 1781–1793. doi:10.1139/cjfas-2016-0137
 
+Grüss, A., Thorson, J. T., Babcock, E. A., & Tarnecki, J. H. (n.d.). Producing distribution maps for informing ecosystem-based fisheries management using a comprehensive survey database and spatio-temporal models. ICES Journal of Marine Science. doi:10.1093/icesjms/fsx120
+
+Grüss, A., Thorson, J. T., Sagarese, S. R., Babcock, E. A., Karnauskas, M., Walter, J. F., & Drexler, M. (2017). Ontogenetic spatial distributions of red grouper (Epinephelus morio) and gag grouper (Mycteroperca microlepis) in the U.S. Gulf of Mexico. Fisheries Research, 193(Supplement C), 129–142. doi:10.1016/j.fishres.2017.04.006
+
 Hovel, R. A., Thorson, J. T., Carter, J. L., & Quinn, T. P. (2017). Within-lake habitat heterogeneity mediates community response to warming trends. Ecology, 98(9), 2333–2342. doi:10.1002/ecy.1944
+
+Thorson, J. T. (2015). Spatio-temporal variation in fish condition is not consistently explained by density, temperature, or season for California Current groundfishes. Marine Ecology Progress Series, 526, 101–112.
 
 Thorson, J. T. (In press). Three problems with the conventional delta-model for biomass sampling data, and a computationally efficient alternative. Canadian Journal of Fisheries and Aquatic Sciences. doi:10.1139/cjfas-2017-0266
 
