@@ -4,6 +4,10 @@ As the message states, this error indicates that you have either 0% or 100% enco
 
 The easiest solution is to exclude any species where any year was 0% or 100% encounters. If you don't want to do this, there are several alternative solutions, and all are experimental:
 
+1.  If using `VAST` and some species-year combinations have 100% encounter rates, then you can use `ObsModel[2]=3`, e.g.,`ObsModel=c(1,3)`. This indicates that VAST should check for species-years combinations with 100% encounter rates and, for any such combination, fix the intercept for encounter probability to an extremely high value such that predicted encounter rates are essentially 100% for that year.  This generally eliminates any leverage for data in that year on random effect `epsilon2_stp`, although you may also want to add some temporal structure to this random effect as well. 
+
+1.  If using `VAST` and specifying that each spatio-temporal term is independent among species and categories (using `FieldConfig = c("Omega1"="IID", "Epsilon1"="IID", "Omega2"="IID", "Epsilon2"="IID")`), you can identify any year-category combination that has 0% encounters and change all data from that year-category combination to `NA`.  `VAST` will then turn-off intercepts for those species-category combinations, and `SpatialDeltaGLMM::PlotIndex_Fn` is designed to predict zero total abundance for those year-category combinations when calculating and plotting the abundance-indices.  This is useful during compositional-expansion, when the other solutions are not feasible.
+
 1. You could make the intercept for encounter-probability/zero-inflation constant over time via `Data_Fn` input `RhoConfig=c("Beta1"=3,"Beta2"=0,"Epsilon1"=0,"Epsilon2"=0)`.  You can then over-ride the error message via `Data_Fn( ..., "CheckForErrors"=FALSE)`. 
 
 1. You could make the intercept for encounter-probability/zero-inflation a random effect that is independent among years, follows a random-walk, or follows a first-order autoregressive process using `RhoConfig=c("Beta1"=1,"Beta2"=0,"Epsilon1"=0,"Epsilon2"=0)` or `RhoConfig=c("Beta1"=2,"Beta2"=0,"Epsilon1"=0,"Epsilon2"=0)` or `RhoConfig=c("Beta1"=4,"Beta2"=0,"Epsilon1"=0,"Epsilon2"=0)`, respectively
@@ -30,7 +34,5 @@ TmbList = VAST::Build_TMB_Fn("Map"=Map_customized, ...) # where ... is your prev
 ``` 
 
 This will build a TMB model with customized restrictions on parameters, but likely requires understanding the structure of the model in detail, as well as how to use the `map` input to `TMB::MakeADFun`
-
-1.  If using `VAST` and specifying that each spatio-temporal term is independent among species and categories (using `FieldConfig = c("Omega1"="IID", "Epsilon1"="IID", "Omega2"="IID", "Epsilon2"="IID")`), you can identify any year-category combination that has 0% encounters and change all data from that year-category combination to `NA`.  `VAST` will then turn-off intercepts for those species-category combinations, and `SpatialDeltaGLMM::PlotIndex_Fn` is designed to predict zero total abundance for those year-category combinations when calculating and plotting the abundance-indices.  This is useful during compositional-expansion, when the other solutions are not feasible.
 
 Please note that none of these solutions are "conventional" (because the conventional delta-GLMM involves an intercept for each year) but they each could overcome the issue of having 0% or 100% encounters in any year.
