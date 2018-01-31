@@ -31,6 +31,8 @@ Grüss, A., Thorson, J. T., Babcock, E. A., & Tarnecki, J. H. (n.d.). Producing 
 
 Grüss, A., Thorson, J. T., Sagarese, S. R., Babcock, E. A., Karnauskas, M., Walter, J. F., & Drexler, M. (2017). Ontogenetic spatial distributions of red grouper (Epinephelus morio) and gag grouper (Mycteroperca microlepis) in the U.S. Gulf of Mexico. Fisheries Research, 193(Supplement C), 129–142. doi:10.1016/j.fishres.2017.04.006
 
+Grüss, A., Drexler, M. D., Ainsworth, C. H., Babcock, E. A., Tarnecki, J. H., and Love, M. S. 2018. Producing Distribution Maps for a Spatially-Explicit Ecosystem Model Using Large Monitoring and Environmental Databases and a Combination of Interpolation and Extrapolation. Frontiers in Marine Science, 5. https://www.frontiersin.org/articles/10.3389/fmars.2018.00016/full.
+
 Hovel, R. A., Thorson, J. T., Carter, J. L., & Quinn, T. P. (2017). Within-lake habitat heterogeneity mediates community response to warming trends. Ecology, 98(9), 2333–2342. doi:10.1002/ecy.1944
 
 Thorson, J. T. (2015). Spatio-temporal variation in fish condition is not consistently explained by density, temperature, or season for California Current groundfishes. Marine Ecology Progress Series, 526, 101–112.
