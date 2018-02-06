@@ -27,7 +27,7 @@ I would love to keep track of stock assessments, reports, and papers that either
 
 Cao, J., Thorson, J. T., Richards, R. A., & Chen, Y. (2017). Spatiotemporal index standardization improves the stock assessment of northern shrimp in the Gulf of Maine. Canadian Journal of Fisheries and Aquatic Sciences, 74(11), 1781–1793. doi:10.1139/cjfas-2016-0137
 
-Grüss, A., Thorson, J. T., Babcock, E. A., & Tarnecki, J. H. (n.d.). Producing distribution maps for informing ecosystem-based fisheries management using a comprehensive survey database and spatio-temporal models. ICES Journal of Marine Science. doi:10.1093/icesjms/fsx120
+Grüss, A., Thorson, J. T., Babcock, E. A., & Tarnecki, J. H. (2018). Producing distribution maps for informing ecosystem-based fisheries management using a comprehensive survey database and spatio-temporal models. ICES Journal of Marine Science. 75(1): 158–177. doi:10.1093/icesjms/fsx120. https://academic.oup.com/icesjms/article-abstract/75/1/158/3958179?redirectedFrom=fulltext
 
 Grüss, A., Thorson, J. T., Sagarese, S. R., Babcock, E. A., Karnauskas, M., Walter, J. F., & Drexler, M. (2017). Ontogenetic spatial distributions of red grouper (Epinephelus morio) and gag grouper (Mycteroperca microlepis) in the U.S. Gulf of Mexico. Fisheries Research, 193(Supplement C), 129–142. doi:10.1016/j.fishres.2017.04.006
 
