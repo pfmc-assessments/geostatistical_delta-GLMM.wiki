@@ -6,10 +6,12 @@ I would love to keep track of stock assessments, reports, and papers that either
 2. Darkblotched rockfish, Pacific FMC, 2015 ([link here](http://www.pcouncil.org/wp-content/uploads/2016/04/Darkblotched_2015_Assessment_Final.pdf))
 3. Dusky rockfish, North Pacific FMC, 2015 ([link here](https://www.afsc.noaa.gov/REFM/Docs/2015/GOAdusky.pdf))
 4. Lingcod, Pacific FMC, 2017 (no link yet)
-5. Yellowtail rockfish, Pacific FMC, 2017 (no link yet)
-6. California Scorpionfish, Pacific FMC, 2017 (no link yet)
-7. Yelloweye rockfish, Pacific FMC, 2017 (no link yet)
-8. Pacific Ocean perch, Pacific FMC, 2017 (no link yet)
+5. Yellowtail rockfish, Pacific FMC, 2017 ([link here](https://www.pcouncil.org/wp-content/uploads/2018/01/YTRK_2017_Final.pdf))
+6. California Scorpionfish, Pacific FMC, 2017 ([link here](https://www.pcouncil.org/wp-content/uploads/2018/01/California_scorpionfish_2017_Final.pdf))
+7. Yelloweye rockfish, Pacific FMC, 2017 ([link here](https://www.pcouncil.org/wp-content/uploads/2017/12/Yelloweye_rockfish_2017_Final.pdf))
+8. Pacific Ocean perch, Pacific FMC, 2017 ([link here](https://www.pcouncil.org/wp-content/uploads/2018/01/PacificOceanPerch2017_Assessment_Final.pdf))
+9.  Arrowtooth flounder, Pacific FMC, 2017 ([link here](https://www.pcouncil.org/wp-content/uploads/2017/12/2017_Arrowtooth_Flounder_Update-20Dec2017.pdf))
+10.  Bocaccio, Pacific FMC, 2017 ([link here](https://www.pcouncil.org/wp-content/uploads/2018/02/FINAL_2017_Bocaccio_Update_Assessment_February_2_2018.pdf))
 
 ### Explored and documented in assessment report
 1. Walleye pollock in Eastern Bering Sea, Pacific FMC, 2016 ([link here](https://www.afsc.noaa.gov/refm/stocks/plan_team/EBSPollock.pdf))
