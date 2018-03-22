@@ -23,6 +23,10 @@ I would love to keep track of stock assessments, reports, and papers that either
 1.  Gulf of Maine shrimp (Jie Cao and Yong Chen)
 2.  Eastern Bering Sea Large copepod abundance index (Yasumiishi)
 
+### Tech memos or white-papers
+
+Strasburger, Moss, Siwicke, Yasumiishi, Pinchuk, Fenske.  Eastern Gulf of Alaska Ecosystem Assessment, July through August 2017.  Available at: https://www.afsc.noaa.gov/publications/AFSC-TM/NOAA-TM-AFSC-367.pdf
+
 ### Peer-reviewed papers using `VAST` (or its precursors: `SpatialDeltaGLMM` and `SpatialDFA`)
 
 Cao, J., Thorson, J. T., Richards, R. A., & Chen, Y. (2017). Spatiotemporal index standardization improves the stock assessment of northern shrimp in the Gulf of Maine. Canadian Journal of Fisheries and Aquatic Sciences, 74(11), 1781–1793. doi:10.1139/cjfas-2016-0137
