@@ -15,8 +15,9 @@ I would love to keep track of stock assessments, reports, and papers that either
 
 ### Explored and documented in assessment report
 1. Walleye pollock in Eastern Bering Sea, Pacific FMC, 2016 ([link here](https://www.afsc.noaa.gov/REFM/Docs/2016/EBSpollock.pdf), see Fig. 1.9)
-2. Hake complex in South Africa (2 species), , 2017 ([link here](https://drupalupload.uct.ac.za/maram/Documents/pub/2017/IWS%202017/MARAM_IWS_2017_Hake_P8.pdf))
+2. Hake complex in South Africa (2 species), 2017 ([link here](https://drupalupload.uct.ac.za/maram/Documents/pub/2017/IWS%202017/MARAM_IWS_2017_Hake_P8.pdf))
 3.  St. Matthews Island Blue King Crab, North Pacific FMC, 2017 ([link here](https://app.box.com/s/eq1gdh1rxlachjne45u4pirax7b4u2zu), pg. 1172)
+4. 10 groundfish species in South and West Coast of South Africa, 2017 ([link here](https://drupalupload.uct.ac.za/maram/Documents/pub/2017/IWS%202017/MARAM_IWS_2017_Hake_BG8.pdf))
 
 ### Used in ecosystem assessment or report
 1.  Eastern Bering Sea ecosystem status report for forage fishes, groundfishes, jellyfish, and salmons (4 separate contributions), NPFMC, 2017 (Yasumiishi) ([link here](https://www.afsc.noaa.gov/ABL/EMA/EMA_BASIS.php))
