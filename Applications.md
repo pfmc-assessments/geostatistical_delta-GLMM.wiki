@@ -29,7 +29,9 @@ I would love to keep track of stock assessments, reports, and papers that either
 
 ### Tech memos or white-papers
 
-Strasburger, Moss, Siwicke, Yasumiishi, Pinchuk, Fenske.  Eastern Gulf of Alaska Ecosystem Assessment, July through August 2017.  Available at: https://www.afsc.noaa.gov/publications/AFSC-TM/NOAA-TM-AFSC-367.pdf
+1.  Strasburger, Moss, Siwicke, Yasumiishi, Pinchuk, Fenske.  Eastern Gulf of Alaska Ecosystem Assessment, July through August 2017.  2018.  Available at: https://www.afsc.noaa.gov/publications/AFSC-TM/NOAA-TM-AFSC-367.pdf
+2.  Xu, Lennert-Cody, Maunder, and Minte-Vera. SPATIOTEMPORAL DYNAMICS OF THE DOLPHIN-ASSOCIATED PURSE-SEINE
+FISHERY FOR YELLOWFIN TUNA IN THE EASTERN PACIFIC OCEAN. 2018.  Available at: https://www.iattc.org/Meetings/Meetings2018/SAC-09/PDFs/Docs/_English/SAC-09-09-EN_Spatial-tempora-modeling-of-yellowfin-CPUE-data.pdf
 
 ### Peer-reviewed papers using `VAST` (or its precursors: `SpatialDeltaGLMM` and `SpatialDFA`)
 
