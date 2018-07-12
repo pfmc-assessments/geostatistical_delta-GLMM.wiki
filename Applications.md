@@ -18,6 +18,7 @@ I would love to keep track of stock assessments, reports, and papers that either
 3.  St. Matthews Island Blue King Crab, North Pacific FMC, 2017 ([link here](https://app.box.com/s/eq1gdh1rxlachjne45u4pirax7b4u2zu), pg. 1172)
 4. 10 groundfish species in South and West Coast of South Africa, 2017 ([link here](https://drupalupload.uct.ac.za/maram/Documents/pub/2017/IWS%202017/MARAM_IWS_2017_Hake_BG8.pdf))
 5.  Bocaccio, Pacific FMC, 2017 ([link here](https://www.pcouncil.org/wp-content/uploads/2018/02/FINAL_2017_Bocaccio_Update_Assessment_February_2_2018.pdf))
+6.  Arrowtooth flounder in Gulf of Alaska, North Pacific FMC ([link here](https://www.afsc.noaa.gov/REFM/Docs/2017/GOAatf.pdf), see Fig. 7.4)
 
 
 ### Used in ecosystem assessment or report
