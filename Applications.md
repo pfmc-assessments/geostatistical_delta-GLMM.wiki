@@ -5,7 +5,7 @@ I would love to keep track of stock assessments, reports, and papers that either
 1. Canary rockfish, Pacific FMC, 2015 ([link here](http://www.pcouncil.org/wp-content/uploads/2015/05/D8_Att1_Canary_2015_FULL-E-Only_JUN2015BB.pdf))
 2. Darkblotched rockfish, Pacific FMC, 2015 ([link here](http://www.pcouncil.org/wp-content/uploads/2016/04/Darkblotched_2015_Assessment_Final.pdf))
 3. Dusky rockfish, North Pacific FMC, 2015 ([link here](https://www.afsc.noaa.gov/REFM/Docs/2015/GOAdusky.pdf))
-4. Lingcod, Pacific FMC, 2017 (no link yet)
+4. Lingcod, Pacific FMC, 2017 ([link here](https://www.pcouncil.org/wp-content/uploads/2018/07/Lingcod_2017_Complete_Final.pdf))
 5. Yellowtail rockfish, Pacific FMC, 2017 ([link here](https://www.pcouncil.org/wp-content/uploads/2018/01/YTRK_2017_Final.pdf))
 6. California Scorpionfish, Pacific FMC, 2017 ([link here](https://www.pcouncil.org/wp-content/uploads/2018/01/California_scorpionfish_2017_Final.pdf))
 7. Yelloweye rockfish, Pacific FMC, 2017 ([link here](https://www.pcouncil.org/wp-content/uploads/2017/12/Yelloweye_rockfish_2017_Final.pdf))
