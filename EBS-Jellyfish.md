@@ -1,3 +1,5 @@
+* Note:  Ellen Yasumiishi added this, James Thorson is mildly editing to improve readability.
+
 ```R
 
 setwd("C:/Users/Alien/Documents")
