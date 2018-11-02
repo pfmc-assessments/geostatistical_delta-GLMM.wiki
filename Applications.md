@@ -1,5 +1,5 @@
 ### Overview
-I would love to keep track of stock assessments, reports, and papers that either used or explored using `SpatialDeltGLMM` or `VAST`, to help make decisions about investment in maintaining and improving the software.  
+I would love to keep track of stock assessments, reports, and papers that either used or explored using `SpatialDeltGLMM` or `VAST`, to help make decisions about investment in maintaining and improving the software.  Some documents listed below used code that was branched from `SpatialDeltGLMM` or `VAST` and is now independently maintained. 
 
 ### Used and documented as base case for a stock assessment
 1. Canary rockfish, Pacific FMC, 2015 ([link here](http://www.pcouncil.org/wp-content/uploads/2015/05/D8_Att1_Canary_2015_FULL-E-Only_JUN2015BB.pdf))
@@ -11,6 +11,7 @@ I would love to keep track of stock assessments, reports, and papers that either
 7. Yelloweye rockfish, Pacific FMC, 2017 ([link here](https://www.pcouncil.org/wp-content/uploads/2017/12/Yelloweye_rockfish_2017_Final.pdf))
 8. Pacific Ocean perch, Pacific FMC, 2017 ([link here](https://www.pcouncil.org/wp-content/uploads/2018/01/PacificOceanPerch2017_Assessment_Final.pdf))
 9.  Arrowtooth flounder, Pacific FMC, 2017 ([link here](https://www.pcouncil.org/wp-content/uploads/2017/12/2017_Arrowtooth_Flounder_Update-20Dec2017.pdf))
+10. Albacore tuna, Secretariat of the Pacific Commission, 2018 ([link here](https://www.wcpfc.int/node/31182))
 
 ### Explored and documented in assessment report
 1. Walleye pollock in Eastern Bering Sea, Pacific FMC, 2016 ([link here](https://www.afsc.noaa.gov/REFM/Docs/2016/EBSpollock.pdf), see Fig. 1.9)
@@ -19,7 +20,8 @@ I would love to keep track of stock assessments, reports, and papers that either
 4. 10 groundfish species in South and West Coast of South Africa, 2017 ([link here](https://drupalupload.uct.ac.za/maram/Documents/pub/2017/IWS%202017/MARAM_IWS_2017_Hake_BG8.pdf))
 5.  Bocaccio, Pacific FMC, 2017 ([link here](https://www.pcouncil.org/wp-content/uploads/2018/02/FINAL_2017_Bocaccio_Update_Assessment_February_2_2018.pdf))
 6.  Arrowtooth flounder in Gulf of Alaska, North Pacific FMC, 2017 ([link here](https://www.afsc.noaa.gov/REFM/Docs/2017/GOAatf.pdf), see Fig. 7.4)
-
+7.  Bigeye tuna in West and Central Pacific Ocean, Secretariat of the Pacific Commission, 2017 ([link here](https://www.wcpfc.int/node/29518))
+8.  Yellowfin tuna in Western and Central Pacific Ocean, Secretariat of the Pacific Commission, 2017 ([link here](https://www.wcpfc.int/node/29519))
 
 ### Used in ecosystem assessment or report
 1.  Eastern Bering Sea ecosystem status report for forage fishes, groundfishes, jellyfish, and salmons (4 separate contributions), NPFMC, 2017 (Yasumiishi et al.) ([link here](https://www.afsc.noaa.gov/ABL/EMA/EMA_BASIS.php))
@@ -34,39 +36,47 @@ I would love to keep track of stock assessments, reports, and papers that either
 1.  Strasburger, Moss, Siwicke, Yasumiishi, Pinchuk, Fenske.  Eastern Gulf of Alaska Ecosystem Assessment, July through August 2017.  2018.  Available at: https://www.afsc.noaa.gov/publications/AFSC-TM/NOAA-TM-AFSC-367.pdf
 2.  Xu, Lennert-Cody, Maunder, and Minte-Vera. SPATIOTEMPORAL DYNAMICS OF THE DOLPHIN-ASSOCIATED PURSE-SEINE
 FISHERY FOR YELLOWFIN TUNA IN THE EASTERN PACIFIC OCEAN. 2018.  Available at: https://www.iattc.org/Meetings/Meetings2018/SAC-09/PDFs/Docs/_English/SAC-09-09-EN_Spatial-tempora-modeling-of-yellowfin-CPUE-data.pdf
+3.  Tremblay-Boyer, L. and McKechnie, S. (2018). Background analyses for the 2018 stock assessment of South Pacific albacore tuna. WCPFC-SC14-2018/SA-IP-07. Available at: https://www.wcpfc.int/node/31260
+4.  Tremblay-Boyer, L. and Pilling, G. (2017). Exploratory geostatistical analyses of Pacific-wide operational longline CPUE data for WCPO tuna assessments. WCPFC-SC13-2017/SA-WP-03, Rarotonga, Cook Islands, 9–17 August 2017. Accessible here: https://www.wcpfc.int/node/29516
 
 ### Peer-reviewed papers using `VAST` (or its precursors: `SpatialDeltaGLMM` and `SpatialDFA`)
 
-Cao, J., Thorson, J. T., Richards, R. A., & Chen, Y. (2017). Spatiotemporal index standardization improves the stock assessment of northern shrimp in the Gulf of Maine. Canadian Journal of Fisheries and Aquatic Sciences, 74(11), 1781–1793. doi:10.1139/cjfas-2016-0137
+Cao, J., Thorson, J. T., Richards, R. A., & Chen, Y. (2017). Spatiotemporal index standardization improves the stock assessment of northern shrimp in the Gulf of Maine. Canadian Journal of Fisheries and Aquatic Sciences, 74(11), 1781–1793. https://doi.org/10.1139/cjfas-2016-0137
 
-Grüss, A., Thorson, J. T., Babcock, E. A., & Tarnecki, J. H. (2018). Producing distribution maps for informing ecosystem-based fisheries management using a comprehensive survey database and spatio-temporal models. ICES Journal of Marine Science. 75(1): 158–177. doi:10.1093/icesjms/fsx120. https://academic.oup.com/icesjms/article-abstract/75/1/158/3958179?redirectedFrom=fulltext
+Grüss, A., Thorson, J. T., Babcock, E. A., & Tarnecki, J. H. (2018). Producing distribution maps for informing ecosystem-based fisheries management using a comprehensive survey database and spatio-temporal models. ICES Journal of Marine Science. 75(1): 158–177. https://doi.org/10.1093/icesjms/fsx120.  
 
-Grüss, A., Thorson, J. T., Sagarese, S. R., Babcock, E. A., Karnauskas, M., Walter, J. F., & Drexler, M. (2017). Ontogenetic spatial distributions of red grouper (Epinephelus morio) and gag grouper (Mycteroperca microlepis) in the U.S. Gulf of Mexico. Fisheries Research, 193(Supplement C), 129–142. doi:10.1016/j.fishres.2017.04.006
+Grüss, A., Thorson, J. T., Sagarese, S. R., Babcock, E. A., Karnauskas, M., Walter, J. F., & Drexler, M. (2017). Ontogenetic spatial distributions of red grouper (Epinephelus morio) and gag grouper (Mycteroperca microlepis) in the U.S. Gulf of Mexico. Fisheries Research, 193(Supplement C), 129–142. https://doi.org/10.1016/j.fishres.2017.04.006
 
 Grüss, A., Drexler, M. D., Ainsworth, C. H., Babcock, E. A., Tarnecki, J. H., and Love, M. S. 2018. Producing Distribution Maps for a Spatially-Explicit Ecosystem Model Using Large Monitoring and Environmental Databases and a Combination of Interpolation and Extrapolation. Frontiers in Marine Science, 5. https://www.frontiersin.org/articles/10.3389/fmars.2018.00016/full.
 
-Hovel, R. A., Thorson, J. T., Carter, J. L., & Quinn, T. P. (2017). Within-lake habitat heterogeneity mediates community response to warming trends. Ecology, 98(9), 2333–2342. doi:10.1002/ecy.1944
+Hovel, R. A., Thorson, J. T., Carter, J. L., & Quinn, T. P. (2017). Within-lake habitat heterogeneity mediates community response to warming trends. Ecology, 98(9), 2333–2342. https://doi.org/10.1002/ecy.1944
 
-Thorson, J. , Haltuch, M.  (In press). Spatio-temporal analysis of compositional data: increased precision and improved workflow using model-based inputs to stock assessment. Canadian Journal of Fisheries and Aquatic Sciences.  DOI: 10.1139/cjfas-2018-0015.  
+Thorson, J. , Haltuch, M. (In press). Spatio-temporal analysis of compositional data: increased precision and improved workflow using model-based inputs to stock assessment. Canadian Journal of Fisheries and Aquatic Sciences. https://doi.org/ 10.1139/cjfas-2018-0015.
 
 Thorson, J. T. (2015). Spatio-temporal variation in fish condition is not consistently explained by density, temperature, or season for California Current groundfishes. Marine Ecology Progress Series, 526, 101–112.
 
-Thorson, J. T. (In press). Three problems with the conventional delta-model for biomass sampling data, and a computationally efficient alternative. Canadian Journal of Fisheries and Aquatic Sciences. doi:10.1139/cjfas-2017-0266
+Thorson, J. T. 2019. Guidance for decisions using the Vector Autoregressive Spatio-Temporal (VAST) package in stock, ecosystem, habitat and climate assessments. Fisheries Research, 210: 143–161.
 
-Thorson, J. T., & Barnett, L. A. K. (2017). Comparing estimates of abundance trends and distribution shifts using single- and multispecies models of fishes and biogenic habitat. ICES Journal of Marine Science, 74(5), 1311–1321. doi:10.1093/icesjms/fsw193
+Thorson, J. T. (In press). Three problems with the conventional delta-model for biomass sampling data, and a computationally efficient alternative. Canadian Journal of Fisheries and Aquatic Sciences. https://doi.org/10.1139/cjfas-2017-0266
 
-Thorson, J. T., Fonner, R., Haltuch, M. A., Ono, K., & Winker, H. (2017). Accounting for spatiotemporal variation and fisher targeting when estimating abundance from multispecies fishery data. Canadian Journal of Fisheries and Aquatic Sciences, 74(11), 1794–1807. doi:10.1139/cjfas-2015-0598
+Thorson, J. T. In press. Forecast skill for predicting distribution shifts: A retrospective experiment for marine fishes in the Eastern Bering Sea. Fish and Fisheries.
 
-Thorson, J. T., Ianelli, J. N., & Kotwicki, S. (In press). The relative influence of temperature and size-structure on fish distribution shifts: A case-study on Walleye pollock in the Bering Sea. Fish and Fisheries, n/a–n/a. doi:10.1111/faf.12225
+Thorson, J. T., & Barnett, L. A. K. (2017). Comparing estimates of abundance trends and distribution shifts using single- and multispecies models of fishes and biogenic habitat. ICES Journal of Marine Science, 74(5), 1311–1321. https://doi.org/10.1093/icesjms/fsw193
 
-Thorson, J. T., Ianelli, J. N., Larsen, E. A., Ries, L., Scheuerell, M. D., Szuwalski, C., & Zipkin, E. F. (2016). Joint dynamic species distribution models: a tool for community ordination and spatio-temporal monitoring. Global Ecology and Biogeography, 25(9), 1144–1158. doi:10.1111/geb.12464
+Thorson, J. T., Fonner, R., Haltuch, M. A., Ono, K., & Winker, H. (2017). Accounting for spatiotemporal variation and fisher targeting when estimating abundance from multispecies fishery data. Canadian Journal of Fisheries and Aquatic Sciences, 74(11), 1794–1807. https://doi.org/10.1139/cjfas-2015-0598
 
-Thorson, J. T., & Kristensen, K. (2016). Implementing a generic method for bias correction in statistical models using random effects, with spatial and population dynamics examples. Fisheries Research, 175, 66–74. doi:10.1016/j.fishres.2015.11.016
+Thorson, J. T., Ianelli, J. N., & Kotwicki, S. (In press). The relative influence of temperature and size-structure on fish distribution shifts: A case-study on Walleye pollock in the Bering Sea. Fish and Fisheries, n/a–n/a. https://doi.org/10.1111/faf.12225
 
-Thorson, J. T., Pinsky, M. L., & Ward, E. J. (2016). Model-based inference for estimating shifts in species distribution, area occupied and centre of gravity. Methods in Ecology and Evolution, 7(8), 990–1002. doi:10.1111/2041-210X.12567
+Thorson, J. T., Ianelli, J. N., Larsen, E. A., Ries, L., Scheuerell, M. D., Szuwalski, C., & Zipkin, E. F. (2016). Joint dynamic species distribution models: a tool for community ordination and spatio-temporal monitoring. Global Ecology and Biogeography, 25(9), 1144–1158. https://doi.org/10.1111/geb.12464
 
-Thorson, J. T., Rindorf, A., Gao, J., Hanselman, D. H., & Winker, H. (2016). Density-dependent changes in effective area occupied for sea-bottom-associated marine fishes. Proc. R. Soc. B, 283(1840), 20161853. doi:10.1098/rspb.2016.1853
+Thorson, J. T., & Kristensen, K. (2016). Implementing a generic method for bias correction in statistical models using random effects, with spatial and population dynamics examples. Fisheries Research, 175, 66–74. https://doi.org/10.1016/j.fishres.2015.11.016
 
-Thorson, J. T., Shelton, A. O., Ward, E. J., & Skaug, H. J. (2015). Geostatistical delta-generalized linear mixed models improve precision for estimated abundance indices for West Coast groundfishes. ICES Journal of Marine Science: Journal Du Conseil, 72(5), 1297–1310. doi:10.1093/icesjms/fsu243
+Thorson, J. T., Pinsky, M. L., & Ward, E. J. (2016). Model-based inference for estimating shifts in species distribution, area occupied and centre of gravity. Methods in Ecology and Evolution, 7(8), 990–1002. https://doi.org/10.1111/2041-210X.12567
+
+Thorson, J. T., Rindorf, A., Gao, J., Hanselman, D. H., & Winker, H. (2016). Density-dependent changes in effective area occupied for sea-bottom-associated marine fishes. Proc. R. Soc. B, 283(1840), 20161853. https://doi.org/10.1098/rspb.2016.1853
+
+Thorson, J. T., Scheuerell, M. D., Olden, J. D., and Schindler, D. E. 2018. Spatial heterogeneity contributes more to portfolio effects than species variability in bottom-associated marine fishes. Proc. R. Soc. B, 285: 20180915.
+
+Thorson, J. T., Shelton, A. O., Ward, E. J., & Skaug, H. J. (2015). Geostatistical delta-generalized linear mixed models improve precision for estimated abundance indices for West Coast groundfishes. ICES Journal of Marine Science: Journal Du Conseil, 72(5), 1297–1310. https://doi.org/10.1093/icesjms/fsu243
 
 
