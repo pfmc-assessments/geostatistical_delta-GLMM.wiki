@@ -12,6 +12,7 @@ I would love to keep track of stock assessments, reports, and papers that either
 8. Pacific Ocean perch, Pacific FMC, 2017 ([link here](https://www.pcouncil.org/wp-content/uploads/2018/01/PacificOceanPerch2017_Assessment_Final.pdf))
 9.  Arrowtooth flounder, Pacific FMC, 2017 ([link here](https://www.pcouncil.org/wp-content/uploads/2017/12/2017_Arrowtooth_Flounder_Update-20Dec2017.pdf))
 10. Albacore tuna, Secretariat of the Pacific Commission, 2018 ([link here](https://www.wcpfc.int/node/31182))
+11. Northern shrimp, New England FMC, 2018 ([link here](http://www.asmfc.org/uploads/file/5bc798aaNShrimpBenchmarkAssessment_PeerReviewReport_2018_web.pdf), see Fig. 3.4-3.6)
 
 ### Explored and documented in assessment report
 1. Walleye pollock in Eastern Bering Sea, Pacific FMC, 2016 ([link here](https://www.afsc.noaa.gov/REFM/Docs/2016/EBSpollock.pdf), see Fig. 1.9)
@@ -28,8 +29,7 @@ I would love to keep track of stock assessments, reports, and papers that either
 2.  Gulf of Alaska ecosystem status report for forage fishes, groundfishes, nd salmons (3 separate contributions), NPFMC, 2017 (Moss et al.) ([link here](https://www.afsc.noaa.gov/ABL/EMA/EMA_GOA.php))
 
 ### Explored informally (e.g., to cite as "personal communication")
-1.  Gulf of Maine shrimp (Jie Cao and Yong Chen)
-2.  Eastern Bering Sea Large copepod abundance index (Yasumiishi)
+1.  Eastern Bering Sea Large copepod abundance index (Yasumiishi)
 
 ### Tech memos or white-papers
 
