@@ -41,48 +41,48 @@ FISHERY FOR YELLOWFIN TUNA IN THE EASTERN PACIFIC OCEAN. 2018.  Available at: ht
 
 ### Peer-reviewed papers using `VAST` (or its precursors: `SpatialDeltaGLMM` and `SpatialDFA`)
 
-Cao, J., Thorson, J. T., Richards, R. A., & Chen, Y. (2017). Spatiotemporal index standardization improves the stock assessment of northern shrimp in the Gulf of Maine. Canadian Journal of Fisheries and Aquatic Sciences, 74(11), 1781–1793. https://doi.org/10.1139/cjfas-2016-0137
+1. Cao, J., Thorson, J. T., Richards, R. A., & Chen, Y. (2017). Spatiotemporal index standardization improves the stock assessment of northern shrimp in the Gulf of Maine. Canadian Journal of Fisheries and Aquatic Sciences, 74(11), 1781–1793. https://doi.org/10.1139/cjfas-2016-0137
 
-Grüss, A., Thorson, J. T., Babcock, E. A., & Tarnecki, J. H. (2018). Producing distribution maps for informing ecosystem-based fisheries management using a comprehensive survey database and spatio-temporal models. ICES Journal of Marine Science. 75(1): 158–177. https://doi.org/10.1093/icesjms/fsx120.  
+1. Grüss, A., Thorson, J. T., Babcock, E. A., & Tarnecki, J. H. (2018). Producing distribution maps for informing ecosystem-based fisheries management using a comprehensive survey database and spatio-temporal models. ICES Journal of Marine Science. 75(1): 158–177. https://doi.org/10.1093/icesjms/fsx120.  
 
-Grüss, A., Thorson, J. T., Sagarese, S. R., Babcock, E. A., Karnauskas, M., Walter, J. F., & Drexler, M. (2017). Ontogenetic spatial distributions of red grouper (Epinephelus morio) and gag grouper (Mycteroperca microlepis) in the U.S. Gulf of Mexico. Fisheries Research, 193(Supplement C), 129–142. https://doi.org/10.1016/j.fishres.2017.04.006
+1. Grüss, A., Thorson, J. T., Sagarese, S. R., Babcock, E. A., Karnauskas, M., Walter, J. F., & Drexler, M. (2017). Ontogenetic spatial distributions of red grouper (Epinephelus morio) and gag grouper (Mycteroperca microlepis) in the U.S. Gulf of Mexico. Fisheries Research, 193(Supplement C), 129–142. https://doi.org/10.1016/j.fishres.2017.04.006
 
-Grüss, A., Drexler, M. D., Ainsworth, C. H., Babcock, E. A., Tarnecki, J. H., and Love, M. S. 2018. Producing Distribution Maps for a Spatially-Explicit Ecosystem Model Using Large Monitoring and Environmental Databases and a Combination of Interpolation and Extrapolation. Frontiers in Marine Science, 5. https://www.frontiersin.org/articles/10.3389/fmars.2018.00016/full.
+1. Grüss, A., Drexler, M. D., Ainsworth, C. H., Babcock, E. A., Tarnecki, J. H., and Love, M. S. 2018. Producing Distribution Maps for a Spatially-Explicit Ecosystem Model Using Large Monitoring and Environmental Databases and a Combination of Interpolation and Extrapolation. Frontiers in Marine Science, 5. https://www.frontiersin.org/articles/10.3389/fmars.2018.00016/full.
 
-Hovel, R. A., Thorson, J. T., Carter, J. L., & Quinn, T. P. (2017). Within-lake habitat heterogeneity mediates community response to warming trends. Ecology, 98(9), 2333–2342. https://doi.org/10.1002/ecy.1944
+1. Hovel, R. A., Thorson, J. T., Carter, J. L., & Quinn, T. P. (2017). Within-lake habitat heterogeneity mediates community response to warming trends. Ecology, 98(9), 2333–2342. https://doi.org/10.1002/ecy.1944
 
-Marshall, K. N., Duffy-Anderson, J. T., Ward, E. J., Anderson, S. C., Hunsicker, M. E., and Williams, B. C. 2019. Long-term trends in ichthyoplankton assemblage structure, biodiversity, and synchrony in the Gulf of Alaska and their relationships to climate. Progress in Oceanography, 170: 134–145.
+1. Marshall, K. N., Duffy-Anderson, J. T., Ward, E. J., Anderson, S. C., Hunsicker, M. E., and Williams, B. C. 2019. Long-term trends in ichthyoplankton assemblage structure, biodiversity, and synchrony in the Gulf of Alaska and their relationships to climate. Progress in Oceanography, 170: 134–145.
 
-McGowan, D. W., Horne, J. K., Thorson, J. T., and Zimmermann, M. (n.d.). Influence of environmental factors on capelin distributions in the Gulf of Alaska. Deep Sea Research Part II: Topical Studies in Oceanography. https://www.sciencedirect.com/science/article/pii/S0967064517302205
+1. McGowan, D. W., Horne, J. K., Thorson, J. T., and Zimmermann, M. (n.d.). Influence of environmental factors on capelin distributions in the Gulf of Alaska. Deep Sea Research Part II: Topical Studies in Oceanography. https://www.sciencedirect.com/science/article/pii/S0967064517302205
 
-Runnebaum, J., Guan, L., Cao, J., O’Brien, L., and Chen, Y. 2017. Habitat suitability modeling based on a spatiotemporal model: an example for cusk in the Gulf of Maine. Canadian Journal of Fisheries and Aquatic Sciences, 75: 1784–1797.
+1. Runnebaum, J., Guan, L., Cao, J., O’Brien, L., and Chen, Y. 2017. Habitat suitability modeling based on a spatiotemporal model: an example for cusk in the Gulf of Maine. Canadian Journal of Fisheries and Aquatic Sciences, 75: 1784–1797.
 
-Thorson, J. , Haltuch, M. (In press). Spatio-temporal analysis of compositional data: increased precision and improved workflow using model-based inputs to stock assessment. Canadian Journal of Fisheries and Aquatic Sciences. https://doi.org/ 10.1139/cjfas-2018-0015.
+1. Thorson, J. , Haltuch, M. (In press). Spatio-temporal analysis of compositional data: increased precision and improved workflow using model-based inputs to stock assessment. Canadian Journal of Fisheries and Aquatic Sciences. https://doi.org/ 10.1139/cjfas-2018-0015.
 
-Thorson, J. T. (2015). Spatio-temporal variation in fish condition is not consistently explained by density, temperature, or season for California Current groundfishes. Marine Ecology Progress Series, 526, 101–112.
+1. Thorson, J. T. (2015). Spatio-temporal variation in fish condition is not consistently explained by density, temperature, or season for California Current groundfishes. Marine Ecology Progress Series, 526, 101–112.
 
-Thorson, J. T. 2019. Guidance for decisions using the Vector Autoregressive Spatio-Temporal (VAST) package in stock, ecosystem, habitat and climate assessments. Fisheries Research, 210: 143–161.
+1. Thorson, J. T. 2019. Guidance for decisions using the Vector Autoregressive Spatio-Temporal (VAST) package in stock, ecosystem, habitat and climate assessments. Fisheries Research, 210: 143–161.
 
-Thorson, J. T. (In press). Three problems with the conventional delta-model for biomass sampling data, and a computationally efficient alternative. Canadian Journal of Fisheries and Aquatic Sciences. https://doi.org/10.1139/cjfas-2017-0266
+1. Thorson, J. T. (In press). Three problems with the conventional delta-model for biomass sampling data, and a computationally efficient alternative. Canadian Journal of Fisheries and Aquatic Sciences. https://doi.org/10.1139/cjfas-2017-0266
 
-Thorson, J.T., 2017. Three problems with the conventional delta-model for biomass sampling data, and a computationally efficient alternative. Can. J. Fish. Aquat. Sci. 75, 1369–1382. https://doi.org/10.1139/cjfas-2017-0266
+1. Thorson, J.T., 2017. Three problems with the conventional delta-model for biomass sampling data, and a computationally efficient alternative. Can. J. Fish. Aquat. Sci. 75, 1369–1382. https://doi.org/10.1139/cjfas-2017-0266
 
-Thorson, J. T., & Barnett, L. A. K. (2017). Comparing estimates of abundance trends and distribution shifts using single- and multispecies models of fishes and biogenic habitat. ICES Journal of Marine Science, 74(5), 1311–1321. https://doi.org/10.1093/icesjms/fsw193
+1. Thorson, J. T., & Barnett, L. A. K. (2017). Comparing estimates of abundance trends and distribution shifts using single- and multispecies models of fishes and biogenic habitat. ICES Journal of Marine Science, 74(5), 1311–1321. https://doi.org/10.1093/icesjms/fsw193
 
-Thorson, J. T., Fonner, R., Haltuch, M. A., Ono, K., & Winker, H. (2017). Accounting for spatiotemporal variation and fisher targeting when estimating abundance from multispecies fishery data. Canadian Journal of Fisheries and Aquatic Sciences, 74(11), 1794–1807. https://doi.org/10.1139/cjfas-2015-0598
+1. Thorson, J. T., Fonner, R., Haltuch, M. A., Ono, K., & Winker, H. (2017). Accounting for spatiotemporal variation and fisher targeting when estimating abundance from multispecies fishery data. Canadian Journal of Fisheries and Aquatic Sciences, 74(11), 1794–1807. https://doi.org/10.1139/cjfas-2015-0598
 
-Thorson, J. T., Ianelli, J. N., & Kotwicki, S. (In press). The relative influence of temperature and size-structure on fish distribution shifts: A case-study on Walleye pollock in the Bering Sea. Fish and Fisheries, n/a–n/a. https://doi.org/10.1111/faf.12225
+1. Thorson, J. T., Ianelli, J. N., & Kotwicki, S. (In press). The relative influence of temperature and size-structure on fish distribution shifts: A case-study on Walleye pollock in the Bering Sea. Fish and Fisheries, n/a–n/a. https://doi.org/10.1111/faf.12225
 
-Thorson, J. T., Ianelli, J. N., Larsen, E. A., Ries, L., Scheuerell, M. D., Szuwalski, C., & Zipkin, E. F. (2016). Joint dynamic species distribution models: a tool for community ordination and spatio-temporal monitoring. Global Ecology and Biogeography, 25(9), 1144–1158. https://doi.org/10.1111/geb.12464
+1. Thorson, J. T., Ianelli, J. N., Larsen, E. A., Ries, L., Scheuerell, M. D., Szuwalski, C., & Zipkin, E. F. (2016). Joint dynamic species distribution models: a tool for community ordination and spatio-temporal monitoring. Global Ecology and Biogeography, 25(9), 1144–1158. https://doi.org/10.1111/geb.12464
 
-Thorson, J. T., & Kristensen, K. (2016). Implementing a generic method for bias correction in statistical models using random effects, with spatial and population dynamics examples. Fisheries Research, 175, 66–74. https://doi.org/10.1016/j.fishres.2015.11.016
+1. Thorson, J. T., & Kristensen, K. (2016). Implementing a generic method for bias correction in statistical models using random effects, with spatial and population dynamics examples. Fisheries Research, 175, 66–74. https://doi.org/10.1016/j.fishres.2015.11.016
 
-Thorson, J. T., Pinsky, M. L., & Ward, E. J. (2016). Model-based inference for estimating shifts in species distribution, area occupied and centre of gravity. Methods in Ecology and Evolution, 7(8), 990–1002. https://doi.org/10.1111/2041-210X.12567
+1. Thorson, J. T., Pinsky, M. L., & Ward, E. J. (2016). Model-based inference for estimating shifts in species distribution, area occupied and centre of gravity. Methods in Ecology and Evolution, 7(8), 990–1002. https://doi.org/10.1111/2041-210X.12567
 
-Thorson, J. T., Rindorf, A., Gao, J., Hanselman, D. H., & Winker, H. (2016). Density-dependent changes in effective area occupied for sea-bottom-associated marine fishes. Proc. R. Soc. B, 283(1840), 20161853. https://doi.org/10.1098/rspb.2016.1853
+1. Thorson, J. T., Rindorf, A., Gao, J., Hanselman, D. H., & Winker, H. (2016). Density-dependent changes in effective area occupied for sea-bottom-associated marine fishes. Proc. R. Soc. B, 283(1840), 20161853. https://doi.org/10.1098/rspb.2016.1853
 
-Thorson, J. T., Scheuerell, M. D., Olden, J. D., and Schindler, D. E. 2018. Spatial heterogeneity contributes more to portfolio effects than species variability in bottom-associated marine fishes. Proc. R. Soc. B, 285: 20180915.
+1. Thorson, J. T., Scheuerell, M. D., Olden, J. D., and Schindler, D. E. 2018. Spatial heterogeneity contributes more to portfolio effects than species variability in bottom-associated marine fishes. Proc. R. Soc. B, 285: 20180915.
 
-Thorson, J. T., Shelton, A. O., Ward, E. J., & Skaug, H. J. (2015). Geostatistical delta-generalized linear mixed models improve precision for estimated abundance indices for West Coast groundfishes. ICES Journal of Marine Science: Journal Du Conseil, 72(5), 1297–1310. https://doi.org/10.1093/icesjms/fsu243
+1. Thorson, J. T., Shelton, A. O., Ward, E. J., & Skaug, H. J. (2015). Geostatistical delta-generalized linear mixed models improve precision for estimated abundance indices for West Coast groundfishes. ICES Journal of Marine Science: Journal Du Conseil, 72(5), 1297–1310. https://doi.org/10.1093/icesjms/fsu243
 
 
