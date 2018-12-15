@@ -51,6 +51,12 @@ Grüss, A., Drexler, M. D., Ainsworth, C. H., Babcock, E. A., Tarnecki, J. H., a
 
 Hovel, R. A., Thorson, J. T., Carter, J. L., & Quinn, T. P. (2017). Within-lake habitat heterogeneity mediates community response to warming trends. Ecology, 98(9), 2333–2342. https://doi.org/10.1002/ecy.1944
 
+Marshall, K. N., Duffy-Anderson, J. T., Ward, E. J., Anderson, S. C., Hunsicker, M. E., and Williams, B. C. 2019. Long-term trends in ichthyoplankton assemblage structure, biodiversity, and synchrony in the Gulf of Alaska and their relationships to climate. Progress in Oceanography, 170: 134–145.
+
+McGowan, D. W., Horne, J. K., Thorson, J. T., and Zimmermann, M. (n.d.). Influence of environmental factors on capelin distributions in the Gulf of Alaska. Deep Sea Research Part II: Topical Studies in Oceanography. https://www.sciencedirect.com/science/article/pii/S0967064517302205
+
+Runnebaum, J., Guan, L., Cao, J., O’Brien, L., and Chen, Y. 2017. Habitat suitability modeling based on a spatiotemporal model: an example for cusk in the Gulf of Maine. Canadian Journal of Fisheries and Aquatic Sciences, 75: 1784–1797.
+
 Thorson, J. , Haltuch, M. (In press). Spatio-temporal analysis of compositional data: increased precision and improved workflow using model-based inputs to stock assessment. Canadian Journal of Fisheries and Aquatic Sciences. https://doi.org/ 10.1139/cjfas-2018-0015.
 
 Thorson, J. T. (2015). Spatio-temporal variation in fish condition is not consistently explained by density, temperature, or season for California Current groundfishes. Marine Ecology Progress Series, 526, 101–112.
@@ -59,7 +65,7 @@ Thorson, J. T. 2019. Guidance for decisions using the Vector Autoregressive Spat
 
 Thorson, J. T. (In press). Three problems with the conventional delta-model for biomass sampling data, and a computationally efficient alternative. Canadian Journal of Fisheries and Aquatic Sciences. https://doi.org/10.1139/cjfas-2017-0266
 
-Thorson, J. T. In press. Forecast skill for predicting distribution shifts: A retrospective experiment for marine fishes in the Eastern Bering Sea. Fish and Fisheries.
+Thorson, J.T., 2017. Three problems with the conventional delta-model for biomass sampling data, and a computationally efficient alternative. Can. J. Fish. Aquat. Sci. 75, 1369–1382. https://doi.org/10.1139/cjfas-2017-0266
 
 Thorson, J. T., & Barnett, L. A. K. (2017). Comparing estimates of abundance trends and distribution shifts using single- and multispecies models of fishes and biogenic habitat. ICES Journal of Marine Science, 74(5), 1311–1321. https://doi.org/10.1093/icesjms/fsw193
 
