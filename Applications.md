@@ -57,7 +57,9 @@ FISHERY FOR YELLOWFIN TUNA IN THE EASTERN PACIFIC OCEAN. 2018.  Available at: ht
 
 1. Runnebaum, J., Guan, L., Cao, J., O’Brien, L., and Chen, Y. 2017. Habitat suitability modeling based on a spatiotemporal model: an example for cusk in the Gulf of Maine. Canadian Journal of Fisheries and Aquatic Sciences, 75: 1784–1797.
 
-1. Thorson, J. , Haltuch, M. (In press). Spatio-temporal analysis of compositional data: increased precision and improved workflow using model-based inputs to stock assessment. Canadian Journal of Fisheries and Aquatic Sciences. https://doi.org/ 10.1139/cjfas-2018-0015.
+1. Timbs, J., Powell, E., Mann, R. 2018. Assessment of the Relationship of Stock and Recruitment in the Atlantic Surfclam Spisula solidissima in the Northwestern Atlantic Ocean.  Journal of Shellfish Research 37(5):965-978. https://doi.org/10.2983/035.037.0507   
+
+1. Thorson, J. , Haltuch, M. (In press). Spatio-temporal analysis of compositional data: increased precision and improved workflow using model-based inputs to stock assessment. Canadian Journal of Fisheries and Aquatic Sciences. https://doi.org/10.1139/cjfas-2018-0015.
 
 1. Thorson, J. T. (2015). Spatio-temporal variation in fish condition is not consistently explained by density, temperature, or season for California Current groundfishes. Marine Ecology Progress Series, 526, 101–112.
 
