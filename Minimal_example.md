@@ -17,7 +17,9 @@ library(VAST)
 DateFile = paste0(getwd(),'/VAST_output/')
   dir.create(DateFile)
 
-# load data set, see `?load_example` for list of possible options
+# load data set
+# see `?load_example` for list of stocks with example data 
+# that are installed automatically with `FishStatsUtils`. 
 example = load_example( data_set="EBS_pollock" )
 
 # Make settings
@@ -34,4 +36,4 @@ fit = fit_model( "settings"=settings, "Lat_i"=example$sampling_data[,'Lat'], "Lo
 plot_results( settings=settings, fit=fit, working_dir=DateFile )
 ```
 
-This should provide an abundance index for whichever species is chosen in `load_example`, which loads Alaska pollock in the eastern Bering Sea by default.
+This should provide an abundance index for whichever species is chosen in `load_example`, which loads Alaska pollock in the eastern Bering Sea by default. To use `VAST` with a new data set, input new data in the same format as example data and see `Data_Fn` for more details.
