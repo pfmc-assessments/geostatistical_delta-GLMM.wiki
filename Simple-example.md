@@ -1,4 +1,4 @@
-# Minimal example
+# Example of using VAST with high-level wrapper functions
 
 I here demonstrate my efforts to develop high-level functions to simplify running `VAST` for several common model purposes.  At time of writing, this requires installing the development branch of `FishStatsUtils`, although future releases will include this code in the master branch and I may forget to update this page.
 
