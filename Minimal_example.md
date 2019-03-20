@@ -10,7 +10,7 @@ devtools::install_github("james-thorson/FishStatsUtils", ref="development")
 setwd( "D:/UW Hideaway (SyncBackFree)/AFSC/2019-03 -- Making helper functions for VAST" )
 
 # Load packages
-library(TMB)               # Can instead load library(TMBdebug)
+library(TMB)               
 library(VAST)
 
 # Make directory for results
