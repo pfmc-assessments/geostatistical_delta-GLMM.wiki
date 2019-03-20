@@ -13,16 +13,11 @@ setwd( "D:/UW Hideaway (SyncBackFree)/AFSC/2019-03 -- Making helper functions fo
 library(TMB)               # Can instead load library(TMBdebug)
 library(VAST)
 
-# Choose data set
-Data_Set = c("Chatham_rise_hake", "Iceland_cod", "WCGBTS_canary", "GSL_american_plaice", "BC_pacific_cod",
-  "EBS_pollock", "GOA_Pcod", "GOA_pollock", "GB_spring_haddock", "GB_fall_haddock", "SAWC_jacopever",
-  "Aleutian_islands_POP")[6]
-
 # Make directory for results
 DateFile = paste0(getwd(),'/VAST_output/')
   dir.create(DateFile)
 
-# load ddata set
+# load data set, see `?load_example` for list of possible options
 example = load_example( data_set="EBS_pollock" )
 
 # Make settings
