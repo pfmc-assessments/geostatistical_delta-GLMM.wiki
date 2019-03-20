@@ -15,7 +15,6 @@ library(VAST)
 
 # Make directory for results
 DateFile = paste0(getwd(),'/VAST_output/')
-  dir.create(DateFile)
 
 # load data set
 # see `?load_example` for list of stocks with example data 
