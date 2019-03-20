@@ -1,1 +1,42 @@
 # Minimal example
+
+I here demonstrate my efforts to develop high-level functions to simplify running `VAST` for several common model purposes.  At time of writing, this requires installing the development branch of `FishStatsUtils`, although future releases will include this code in the master branch and I may forget to update this page.
+
+```R
+# Download development branch (or perhaps master branch in future releases)
+devtools::install_github("james-thorson/FishStatsUtils", ref="development")
+
+# Set local working directory (change for your machine)
+setwd( "D:/UW Hideaway (SyncBackFree)/AFSC/2019-03 -- Making helper functions for VAST" )
+
+# Load packages
+library(TMB)               # Can instead load library(TMBdebug)
+library(VAST)
+
+# Choose data set
+Data_Set = c("Chatham_rise_hake", "Iceland_cod", "WCGBTS_canary", "GSL_american_plaice", "BC_pacific_cod",
+  "EBS_pollock", "GOA_Pcod", "GOA_pollock", "GB_spring_haddock", "GB_fall_haddock", "SAWC_jacopever",
+  "Aleutian_islands_POP")[6]
+
+# Make directory for results
+DateFile = paste0(getwd(),'/VAST_output/')
+  dir.create(DateFile)
+
+# load ddata set
+example = load_example( data_set="EBS_pollock" )
+
+# Make settings
+settings = make_settings( n_x=50, Region=example$Region, purpose="index" )
+settings$bias.correct = FALSE
+
+# Run model
+fit = fit_model( "settings"=settings, "Lat_i"=example$sampling_data[,'Lat'], "Lon_i"=example$sampling_data[,'Lon'],
+  "t_i"=example$sampling_data[,'Year'], "c_i"=rep(0,nrow(example$sampling_data)),
+  "b_i"=example$sampling_data[,'Catch_KG'], "a_i"=example$sampling_data[,'AreaSwept_km2'],
+  "v_i"=example$sampling_data[,'Vessel'], working_dir=DateFile )
+
+# Plot results
+plot_results( settings=settings, fit=fit, working_dir=DateFile )
+```
+
+This should provide an abundance index for whichever species is chosen in `load_example`, which loads Alaska pollock in the eastern Bering Sea by default.
