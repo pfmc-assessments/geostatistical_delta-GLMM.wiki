@@ -47,6 +47,8 @@ FISHERY FOR YELLOWFIN TUNA IN THE EASTERN PACIFIC OCEAN. 2018.  Available at: ht
 
 1. Dolder, P.J., Thorson, J.T., Minto, C., 2018. Spatial separation of catches in highly mixed fisheries. Sci. Rep. 8, 13886. https://doi.org/10.1038/s41598-018-31881-w
 
+1. Grüss, A., Thorson, J., In press. Developing spatio-temporal models using multiple data types for evaluating population trends and habitat usage. ICES J. Mar. Sci.
+
 1. Grüss, A., Thorson, J.T., Babcock, E.A., Tarnecki, J.H., 2018. Producing distribution maps for informing ecosystem-based fisheries management using a comprehensive survey database and spatio-temporal models. ICES J. Mar. Sci. 75, 158–177. https://doi.org/10.1093/icesjms/fsx120
 
 1. Grüss, A., Thorson, J.T., Sagarese, S.R., Babcock, E.A., Karnauskas, M., Walter, J.F., Drexler, M., 2017. Ontogenetic spatial distributions of red grouper (Epinephelus morio) and gag grouper (Mycteroperca microlepis) in the U.S. Gulf of Mexico. Fish. Res. 193, 129–142. https://doi.org/10.1016/j.fishres.2017.04.006
