@@ -24,7 +24,7 @@ I would love to keep track of stock assessments, reports, and papers that either
 6.  Arrowtooth flounder in Gulf of Alaska, North Pacific FMC, 2017 ([link here](https://www.afsc.noaa.gov/REFM/Docs/2017/GOAatf.pdf), see Fig. 7.4)
 7.  Bigeye tuna in West and Central Pacific Ocean, Secretariat of the Pacific Commission, 2017 ([link here](https://www.wcpfc.int/node/29518))
 8.  Yellowfin tuna in Western and Central Pacific Ocean, Secretariat of the Pacific Commission, 2017 ([link here](https://www.wcpfc.int/node/29519))
-9.  Walleye pollock in Eastern Bering Sea, Pacific FMC, 2018 (link not available online)
+9.  Walleye pollock in Eastern Bering Sea, Pacific FMC, 2018 ([link here](https://www.fisheries.noaa.gov/resource/data/2018-assessment-walleye-pollock-stock-eastern-bering-sea), see Fig. 60)
 
 ### Used in ecosystem assessment or report
 1.  Eastern Bering Sea ecosystem status report for forage fishes, groundfishes, jellyfish, and salmons (4 separate contributions), NPFMC, 2017 (Yasumiishi et al.) ([link here](https://www.afsc.noaa.gov/ABL/EMA/EMA_BASIS.php))
