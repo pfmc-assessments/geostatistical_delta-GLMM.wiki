@@ -22,7 +22,6 @@ example = load_example( data_set="EBS_pollock" )
 # Make settings
 settings = make_settings( n_x=50, Region=example$Region, purpose="index", 
   strata.limits=example$strata.limits )
-settings$bias.correct = FALSE
 
 # Run model
 fit = fit_model( "settings"=settings, "Lat_i"=example$sampling_data[,'Lat'], 
