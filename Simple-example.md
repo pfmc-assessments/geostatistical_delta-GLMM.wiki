@@ -14,9 +14,6 @@ setwd( "D:/UW Hideaway (SyncBackFree)/AFSC/2019-03 -- Making helper functions fo
 library(TMB)               
 library(VAST)
 
-# Make directory for results
-DateFile = paste0(getwd(),'/VAST_output/')
-
 # load data set
 # see `?load_example` for list of stocks with example data 
 # that are installed automatically with `FishStatsUtils`. 
@@ -31,11 +28,10 @@ settings$bias.correct = FALSE
 fit = fit_model( "settings"=settings, "Lat_i"=example$sampling_data[,'Lat'], 
   "Lon_i"=example$sampling_data[,'Lon'], "t_i"=example$sampling_data[,'Year'], 
   "c_i"=rep(0,nrow(example$sampling_data)), "b_i"=example$sampling_data[,'Catch_KG'], 
-  "a_i"=example$sampling_data[,'AreaSwept_km2'], "v_i"=example$sampling_data[,'Vessel'], 
-  working_dir=DateFile )
+  "a_i"=example$sampling_data[,'AreaSwept_km2'], "v_i"=example$sampling_data[,'Vessel'] )
 
 # Plot results
-plot_results( settings=settings, fit=fit, working_dir=DateFile )
+plot_results( settings=settings, fit=fit )
 ```
 
 This should provide an abundance index for whichever species is chosen in `load_example`, which loads Alaska pollock in the eastern Bering Sea by default. To use `VAST` with a new data set, input new data in the same format as example data and see `Data_Fn` for more details.
