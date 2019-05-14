@@ -1,7 +1,7 @@
 To install TMB, please use the following steps:
 =============
 
-1.  Install a recent version of R (JTT currently uses 3.2.2)
+1.  Install a recent version of R
 
 2.  If using a Windows machine, install a *matching* version of Rtools
     + Available at https://cran.r-project.org/bin/windows/Rtools/
