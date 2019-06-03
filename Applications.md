@@ -38,6 +38,7 @@ I would love to keep track of stock assessments, reports, and papers that either
 FISHERY FOR YELLOWFIN TUNA IN THE EASTERN PACIFIC OCEAN. 2018.  Available at: https://www.iattc.org/Meetings/Meetings2018/SAC-09/PDFs/Docs/_English/SAC-09-09-EN_Spatial-tempora-modeling-of-yellowfin-CPUE-data.pdf
 3.  Tremblay-Boyer, L. and McKechnie, S. (2018). Background analyses for the 2018 stock assessment of South Pacific albacore tuna. WCPFC-SC14-2018/SA-IP-07. Available at: https://www.wcpfc.int/node/31260
 4.  Tremblay-Boyer, L. and Pilling, G. (2017). Exploratory geostatistical analyses of Pacific-wide operational longline CPUE data for WCPO tuna assessments. WCPFC-SC13-2017/SA-WP-03, Rarotonga, Cook Islands, 9–17 August 2017. Accessible here: https://www.wcpfc.int/node/29516
+5. Minte-Vera, C., Xu, H., Maunder, M.N., 2019. Stock status indicators for yellowfin tuna in the eastern Pacific Ocean (No. SAC-10-08). Inter-American Tropical Tuna Commission, San Diego, CA. Available at: https://www.iattc.org/Meetings/Meetings2019/SAC-10/Docs/_English/SAC-10-08_Yellowfin%20tuna%20Stock%20status%20indicators.pdf (i.e., Fig. 5)
 
 ### Peer-reviewed papers using `VAST` (or its precursors: `SpatialDeltaGLMM` and `SpatialDFA`)
 
