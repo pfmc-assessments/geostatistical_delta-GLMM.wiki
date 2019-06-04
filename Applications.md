@@ -55,7 +55,10 @@ FISHERY FOR YELLOWFIN TUNA IN THE EASTERN PACIFIC OCEAN. 2018.  Available at: ht
 6.	Grüss, A., Thorson, J.T., Sagarese, S.R., Babcock, E.A., Karnauskas, M., Walter, J.F., Drexler, M., 2017. Ontogenetic spatial distributions of red grouper (Epinephelus morio) and gag grouper (Mycteroperca microlepis) in the U.S. Gulf of Mexico. Fish. Res. 193, 129–142. https://doi.org/10.1016/j.fishres.2017.04.006
 
 7.	Hovel, R.A., Thorson, J.T., Carter, J.L., Quinn, T.P., 2017. Within-lake habitat heterogeneity mediates community response to warming trends. Ecology 98, 2333–2342. https://doi.org/10.1002/ecy.1944
+
 8.	Johnson, K.F., Thorson, J.T., Punt, A.E., 2019. Investigating the value of including depth during spatiotemporal index standardization. Fish. Res. 216, 126–137. https://doi.org/10.1016/j.fishres.2019.04.004
+
+8.	Kai, M., 2019. Spatio-temporal changes in catch rates of pelagic sharks caught by Japanese research and training vessels in the western and central North Pacific. Fish. Res. 216, 177–195. https://doi.org/10.1016/j.fishres.2019.02.015
 
 9.	Marshall, K.N., Duffy-Anderson, J.T., Ward, E.J., Anderson, S.C., Hunsicker, M.E., Williams, B.C., 2019. Long-term trends in ichthyoplankton assemblage structure, biodiversity, and synchrony in the Gulf of Alaska and their relationships to climate. Prog. Oceanogr. 170, 134–145. https://doi.org/10.1016/j.pocean.2018.11.002
 
