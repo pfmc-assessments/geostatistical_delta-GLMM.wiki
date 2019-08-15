@@ -14,6 +14,7 @@ I would love to keep track of stock assessments, reports, and papers that either
 10. Albacore tuna, Secretariat of the Pacific Commission, 2018 ([link here](https://www.wcpfc.int/node/31182))
 11. Northern shrimp, New England FMC, 2018 ([link here](http://www.asmfc.org/uploads/file/5bc798aaNShrimpBenchmarkAssessment_PeerReviewReport_2018_web.pdf), see Fig. 3.4-3.6)
 12. Northern rockfish, Pacific FMC, 2018 ([link here](https://www.afsc.noaa.gov/REFM/Docs/2018/GOA/GOAnork.pdf), see e.g., pg. 20-21)
+13. Lophius budegassa, ICES, 2019 ([link here](http://www.ices.dk/sites/pub/Publication%20Reports/Expert%20Group%20Report/Fisheries%20Resources%20Steering%20Group/2019/WGBIE/01%20WGBIE%202019.pdf), see e.g., Fig. 3.3.5 on pg. 74) 
 
 ### Explored and documented in assessment report
 1. Walleye pollock in Eastern Bering Sea, Pacific FMC, 2016 ([link here](https://www.afsc.noaa.gov/REFM/Docs/2016/EBSpollock.pdf), see Fig. 1.9)
