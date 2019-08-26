@@ -30,7 +30,7 @@ I would love to keep track of stock assessments, reports, and papers that either
 ### Used in ecosystem assessment or report
 1.  Eastern Bering Sea ecosystem status report for forage fishes, groundfishes, jellyfish, and salmons (4 separate contributions), NPFMC, 2017 (Yasumiishi et al.) ([link here](https://www.afsc.noaa.gov/ABL/EMA/EMA_BASIS.php))
 2.  Gulf of Alaska ecosystem status report for forage fishes, groundfishes, nd salmons (3 separate contributions), NPFMC, 2017 (Moss et al.) ([link here](https://www.afsc.noaa.gov/ABL/EMA/EMA_GOA.php))
-3.  Eastern Bering Sea ecosystem status report for jellyfishes, groundfishes, and copepods (3 separate contributions), NPFMC, 2018 ([link here](https://www.afsc.noaa.gov/REFM/Docs/2018/BSAI/ecosysEBS.pdf), see Fig. 42/43/66/67)
+3.  Eastern Bering Sea ecosystem status report for jellyfishes, groundfishes, and copepods (3 separate contributions), NPFMC, 2018 ([link here](https://www.afsc.noaa.gov/REFM/Docs/2018/BSAI/ecosysEBS.pdf), see Fig. 42/43/66/67; pg. 93/94/98)
 
 ### Tech memos or white-papers
 
