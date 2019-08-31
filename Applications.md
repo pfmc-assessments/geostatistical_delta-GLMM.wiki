@@ -41,6 +41,9 @@ FISHERY FOR YELLOWFIN TUNA IN THE EASTERN PACIFIC OCEAN. 2018.  Available at: ht
 3.  Tremblay-Boyer, L. and McKechnie, S. (2018). Background analyses for the 2018 stock assessment of South Pacific albacore tuna. WCPFC-SC14-2018/SA-IP-07. Available at: https://www.wcpfc.int/node/31260
 4.  Tremblay-Boyer, L. and Pilling, G. (2017). Exploratory geostatistical analyses of Pacific-wide operational longline CPUE data for WCPO tuna assessments. WCPFC-SC13-2017/SA-WP-03, Rarotonga, Cook Islands, 9–17 August 2017. Accessible here: https://www.wcpfc.int/node/29516
 5. Minte-Vera, C., Xu, H., Maunder, M.N., 2019. Stock status indicators for yellowfin tuna in the eastern Pacific Ocean (No. SAC-10-08). Inter-American Tropical Tuna Commission, San Diego, CA. Available at: https://www.iattc.org/Meetings/Meetings2019/SAC-10/Docs/_English/SAC-10-08_Yellowfin%20tuna%20Stock%20status%20indicators.pdf (i.e., Fig. 5)
+6. Durcharme-Barth, N., Pilling, G. Background analyses for the 2019 stock assessment of SW Pacific striped marlin. 
+Western and Central Pacific Fisheries Commission, SA-IP-07, 2019. Available at: https://www.wcpfc.int/node/42944 (i.e., Fig. 21
+7. Kinoshita, J., Aoki, Y., Ducharme-Barth, N. and Kiyofuji, H. 2019. Standardized catch per unit effort (CPUE) of skipjack tuna of the Japanese pole-and-line fisheries in the WCPO from 1972 to 2018. WCPFC-SC15-2019/SA-WP-14. ([link here](https://www.researchgate.net/profile/Nicholas_Ducharme-Barth/publication/335395678_Standardized_catch_per_unit_effort_CPUE_of_skipjack_tuna_of_the_Japanese_pole-and-line_fisheries_in_the_WCPO_from_1972_to_2018/links/5d636859458515d610253785/Standardized-catch-per-unit-effort-CPUE-of-skipjack-tuna-of-the-Japanese-pole-and-line-fisheries-in-the-WCPO-from-1972-to-2018.pdf), i.e., Fig. 11)
 
 ### Peer-reviewed papers using `VAST` (or its precursors: `SpatialDeltaGLMM` and `SpatialDFA`)
 
