@@ -13,12 +13,12 @@ I would love to keep track of stock assessments, reports, and papers that either
 9.  Arrowtooth flounder, Pacific FMC, 2017 ([link here](https://www.pcouncil.org/wp-content/uploads/2017/12/2017_Arrowtooth_Flounder_Update-20Dec2017.pdf))
 10. Albacore tuna, Secretariat of the Pacific Commission, 2018 ([link here](https://www.wcpfc.int/node/31182))
 11. Northern shrimp, New England FMC, 2018 ([link here](http://www.asmfc.org/uploads/file/5bc798aaNShrimpBenchmarkAssessment_PeerReviewReport_2018_web.pdf), see Fig. 3.4-3.6)
-12. Northern rockfish, Pacific FMC, 2018 ([link here](https://www.afsc.noaa.gov/REFM/Docs/2018/GOA/GOAnork.pdf), see e.g., pg. 20-21)
+12. Northern rockfish, North Pacific FMC, 2018 ([link here](https://www.afsc.noaa.gov/REFM/Docs/2018/GOA/GOAnork.pdf), see e.g., pg. 20-21)
 13. Lophius budegassa, ICES, 2019 ([link here](http://www.ices.dk/sites/pub/Publication%20Reports/Expert%20Group%20Report/Fisheries%20Resources%20Steering%20Group/2019/WGBIE/01%20WGBIE%202019.pdf), see e.g., Fig. 3.3.5 on pg. 74)
 14. SW Striped Marlin, Western and Central Pacific Fisheries Commission, 2019 ([link here](https://www.researchgate.net/profile/Nicholas_Ducharme-Barth/publication/335395770_Stock_assessment_of_SW_Pacific_striped_marlin_in_the_WCPO/links/5d63643b92851c619d76f478/Stock-assessment-of-SW-Pacific-striped-marlin-in-the-WCPO.pdf), see Fig. 6) 
 
 ### Explored and documented in assessment report
-1. Walleye pollock in Eastern Bering Sea, Pacific FMC, 2016 ([link here](https://www.afsc.noaa.gov/REFM/Docs/2016/EBSpollock.pdf), see Fig. 1.9)
+1. Walleye pollock in Eastern Bering Sea, North Pacific FMC, 2016 ([link here](https://www.afsc.noaa.gov/REFM/Docs/2016/EBSpollock.pdf), see Fig. 1.9)
 2. Hake complex in South Africa (2 species), 2017 ([link here](https://drupalupload.uct.ac.za/maram/Documents/pub/2017/IWS%202017/MARAM_IWS_2017_Hake_P8.pdf))
 3.  St. Matthews Island Blue King Crab, North Pacific FMC, 2017 ([link here](https://app.box.com/s/eq1gdh1rxlachjne45u4pirax7b4u2zu), pg. 1172)
 4. 10 groundfish species in South and West Coast of South Africa, 2017 ([link here](https://drupalupload.uct.ac.za/maram/Documents/pub/2017/IWS%202017/MARAM_IWS_2017_Hake_BG8.pdf))
@@ -26,7 +26,7 @@ I would love to keep track of stock assessments, reports, and papers that either
 6.  Arrowtooth flounder in Gulf of Alaska, North Pacific FMC, 2017 ([link here](https://www.afsc.noaa.gov/REFM/Docs/2017/GOAatf.pdf), see Fig. 7.4)
 7.  Bigeye tuna in West and Central Pacific Ocean, Secretariat of the Pacific Commission, 2017 ([link here](https://www.wcpfc.int/node/29518))
 8.  Yellowfin tuna in Western and Central Pacific Ocean, Secretariat of the Pacific Commission, 2017 ([link here](https://www.wcpfc.int/node/29519))
-9.  Walleye pollock in Eastern Bering Sea, Pacific FMC, 2018 ([link here](https://www.fisheries.noaa.gov/resource/data/2018-assessment-walleye-pollock-stock-eastern-bering-sea), see Fig. 60)
+9.  Walleye pollock in Eastern Bering Sea, North Pacific FMC, 2018 ([link here](https://www.fisheries.noaa.gov/resource/data/2018-assessment-walleye-pollock-stock-eastern-bering-sea), see Fig. 60)
 
 ### Used in ecosystem assessment or report
 1.  Eastern Bering Sea ecosystem status report for forage fishes, groundfishes, jellyfish, and salmons (4 separate contributions), NPFMC, 2017 (Yasumiishi et al.) ([link here](https://www.afsc.noaa.gov/ABL/EMA/EMA_BASIS.php))
