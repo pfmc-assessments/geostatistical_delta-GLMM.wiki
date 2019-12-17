@@ -17,6 +17,7 @@ I would love to keep track of stock assessments, reports, and papers that either
 13. Lophius budegassa, ICES, 2019 ([link here](http://www.ices.dk/sites/pub/Publication%20Reports/Expert%20Group%20Report/Fisheries%20Resources%20Steering%20Group/2019/WGBIE/01%20WGBIE%202019.pdf), see e.g., Fig. 3.3.5 on pg. 74)
 14. SW Striped Marlin, Western and Central Pacific Fisheries Commission, 2019 ([link here](https://www.researchgate.net/profile/Nicholas_Ducharme-Barth/publication/335395770_Stock_assessment_of_SW_Pacific_striped_marlin_in_the_WCPO/links/5d63643b92851c619d76f478/Stock-assessment-of-SW-Pacific-striped-marlin-in-the-WCPO.pdf), see Fig. 6) 
 15.  Big skate, Pacific FMC, 2019 ([link here](https://www.pcouncil.org/wp-content/uploads/2019/10/Big_Skate_2019_Oct21.pdf), see Fig. 9-11 and 13-18)
+16. Longnose skate, Pacific FMC, 2019 ([link here](https://www.pcouncil.org/wp-content/uploads/2019/10/Longnose-skate-2019_10212019.pdf), see Fig. 21-25 and 37-40)
 
 ### Explored and documented in assessment report
 1. Walleye pollock in Eastern Bering Sea, North Pacific FMC, 2016 ([link here](https://www.afsc.noaa.gov/REFM/Docs/2016/EBSpollock.pdf), see Fig. 1.9)
@@ -28,6 +29,7 @@ I would love to keep track of stock assessments, reports, and papers that either
 7.  Bigeye tuna in West and Central Pacific Ocean, Secretariat of the Pacific Commission, 2017 ([link here](https://www.wcpfc.int/node/29518))
 8.  Yellowfin tuna in Western and Central Pacific Ocean, Secretariat of the Pacific Commission, 2017 ([link here](https://www.wcpfc.int/node/29519))
 9.  Walleye pollock in Eastern Bering Sea, North Pacific FMC, 2018 ([link here](https://www.fisheries.noaa.gov/resource/data/2018-assessment-walleye-pollock-stock-eastern-bering-sea), see Fig. 60)
+10. Cowcod, Pacific FMC, 2019 ([link here](https://www.pcouncil.org/wp-content/uploads/2019/10/Cowcod_Assessment_2019-10-24.pdf), see Fig. 18)
 
 ### Used in ecosystem assessment or report
 1.  Eastern Bering Sea ecosystem status report for forage fishes, groundfishes, jellyfish, and salmons (4 separate contributions), NPFMC, 2017 (Yasumiishi et al.) ([link here](https://www.afsc.noaa.gov/ABL/EMA/EMA_BASIS.php))
