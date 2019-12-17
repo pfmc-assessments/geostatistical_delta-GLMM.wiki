@@ -18,6 +18,8 @@ I would love to keep track of stock assessments, reports, and papers that either
 14. SW Striped Marlin, Western and Central Pacific Fisheries Commission, 2019 ([link here](https://www.researchgate.net/profile/Nicholas_Ducharme-Barth/publication/335395770_Stock_assessment_of_SW_Pacific_striped_marlin_in_the_WCPO/links/5d63643b92851c619d76f478/Stock-assessment-of-SW-Pacific-striped-marlin-in-the-WCPO.pdf), see Fig. 6) 
 15.  Big skate, Pacific FMC, 2019 ([link here](https://www.pcouncil.org/wp-content/uploads/2019/10/Big_Skate_2019_Oct21.pdf), see Fig. 9-11 and 13-18)
 16. Longnose skate, Pacific FMC, 2019 ([link here](https://www.pcouncil.org/wp-content/uploads/2019/10/Longnose-skate-2019_10212019.pdf), see Fig. 21-25 and 37-40)
+17. Petrale, Pacific FMC, 2019 ([link here](https://www.pcouncil.org/wp-content/uploads/2019/10/Petrale_2019_Update_November_BB.pdf), see Fig. 8-11, 18-26)
+18. Sablefish, Pacific FMC, 2019 ([link here](https://www.pcouncil.org/wp-content/uploads/2019/10/sablefish_20191022.pdf), Fig. 5-6, 12-13, 19-20, 23-24, 27-28, A7)
 
 ### Explored and documented in assessment report
 1. Walleye pollock in Eastern Bering Sea, North Pacific FMC, 2016 ([link here](https://www.afsc.noaa.gov/REFM/Docs/2016/EBSpollock.pdf), see Fig. 1.9)
