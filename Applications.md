@@ -20,6 +20,7 @@ I would love to keep track of stock assessments, reports, and papers that either
 16. Longnose skate, Pacific FMC, 2019 ([link here](https://www.pcouncil.org/wp-content/uploads/2019/10/Longnose-skate-2019_10212019.pdf), see Fig. 21-25 and 37-40)
 17. Petrale, Pacific FMC, 2019 ([link here](https://www.pcouncil.org/wp-content/uploads/2019/10/Petrale_2019_Update_November_BB.pdf), see Fig. 8-11, 18-26)
 18. Sablefish, Pacific FMC, 2019 ([link here](https://www.pcouncil.org/wp-content/uploads/2019/10/sablefish_20191022.pdf), Fig. 5-6, 12-13, 19-20, 23-24, 27-28, A7)
+19. Widow, Pacific FMC, 2019 ([link here](https://www.pcouncil.org/wp-content/uploads/2019/10/2019WidowUpdate_final_clean.pdf), Fig. 11-12, E1)
 
 ### Explored and documented in assessment report
 1. Walleye pollock in Eastern Bering Sea, North Pacific FMC, 2016 ([link here](https://www.afsc.noaa.gov/REFM/Docs/2016/EBSpollock.pdf), see Fig. 1.9)
