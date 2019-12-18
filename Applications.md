@@ -35,6 +35,7 @@ I would love to keep track of stock assessments, reports, and papers that either
 8.  Yellowfin tuna in Western and Central Pacific Ocean, Secretariat of the Pacific Commission, 2017 ([link here](https://www.wcpfc.int/node/29519))
 9.  Walleye pollock in Eastern Bering Sea, North Pacific FMC, 2018 ([link here](https://www.fisheries.noaa.gov/resource/data/2018-assessment-walleye-pollock-stock-eastern-bering-sea), see Fig. 60)
 10. Cowcod, Pacific FMC, 2019 ([link here](https://www.pcouncil.org/wp-content/uploads/2019/10/Cowcod_Assessment_2019-10-24.pdf), see Fig. 18)
+11. Pacific cod in Gulf of Alaska, North Pacific FMC, 2019 ([link here](https://www.afsc.noaa.gov/refm/stocks/plan_team/2019/GOApollock.pdf), see Fig. 1A.8)
 
 ### Used in ecosystem assessment or report
 1.  Eastern Bering Sea ecosystem status report for forage fishes, groundfishes, jellyfish, and salmons (4 separate contributions), NPFMC, 2017 (Yasumiishi et al.) ([link here](https://www.afsc.noaa.gov/ABL/EMA/EMA_BASIS.php))
