@@ -21,7 +21,7 @@ I would love to keep track of stock assessments, reports, and papers that either
 17. Petrale, Pacific FMC, 2019 ([link here](https://www.pcouncil.org/wp-content/uploads/2019/10/Petrale_2019_Update_November_BB.pdf), see Fig. 8-11, 18-26)
 18. Sablefish, Pacific FMC, 2019 ([link here](https://www.pcouncil.org/wp-content/uploads/2019/10/sablefish_20191022.pdf), Fig. 5-6, 12-13, 19-20, 23-24, 27-28, A7)
 19. Widow, Pacific FMC, 2019 ([link here](https://www.pcouncil.org/wp-content/uploads/2019/10/2019WidowUpdate_final_clean.pdf), Fig. 11-12, E1)
-20. Walleye pollock in Bering Sea, North Pacific FMC, 2019 ([link here](https://www.pcouncil.org/wp-content/uploads/2019/10/2019WidowUpdate_final_clean.pdf), see Fig. 17-18, 25-26, 32)
+20. Walleye pollock in Bering Sea, North Pacific FMC, 2019 ([link here](https://www.afsc.noaa.gov/refm/stocks/plan_team/2019/EBSPollock.pdf), see Fig. 17-18, 25-26, 32)
 21. Pacific cod in Bering Sea, North Pacific FMC, 2019 ([link here](https://www.afsc.noaa.gov/refm/stocks/plan_team/2019/EBSpcod.pdf), see Fig. 2.6-2.7, 2.11)
 
 ### Explored and documented in assessment report
