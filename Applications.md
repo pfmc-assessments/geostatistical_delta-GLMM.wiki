@@ -21,8 +21,7 @@ I would love to keep track of stock assessments, reports, and papers that either
 17. Petrale, Pacific FMC, 2019 ([link here](https://www.pcouncil.org/wp-content/uploads/2019/10/Petrale_2019_Update_November_BB.pdf), see Fig. 8-11, 18-26)
 18. Sablefish, Pacific FMC, 2019 ([link here](https://www.pcouncil.org/wp-content/uploads/2019/10/sablefish_20191022.pdf), Fig. 5-6, 12-13, 19-20, 23-24, 27-28, A7)
 19. Widow, Pacific FMC, 2019 ([link here](https://www.pcouncil.org/wp-content/uploads/2019/10/2019WidowUpdate_final_clean.pdf), Fig. 11-12, E1)
-20. Walleye pollock in Bering Sea, North Pacific FMC, 2019 ([link here](https://www.afsc.noaa.gov/refm/stocks/plan_team/2019/EBSPollock.pdf), see Fig. 17-18, 25-26, 32)
-21. Pacific cod in Bering Sea, North Pacific FMC, 2019 ([link here](https://www.afsc.noaa.gov/refm/stocks/plan_team/2019/EBSpcod.pdf), see Fig. 2.6-2.7, 2.11)
+20. Pacific cod in Bering Sea, North Pacific FMC, 2019 ([link here](https://www.afsc.noaa.gov/refm/stocks/plan_team/2019/EBSpcod.pdf), see Fig. 2.6-2.7, 2.11)
 
 ### Explored and documented in assessment report
 1. Walleye pollock in Eastern Bering Sea, North Pacific FMC, 2016 ([link here](https://www.afsc.noaa.gov/REFM/Docs/2016/EBSpollock.pdf), see Fig. 1.9)
@@ -36,6 +35,7 @@ I would love to keep track of stock assessments, reports, and papers that either
 9.  Walleye pollock in Eastern Bering Sea, North Pacific FMC, 2018 ([link here](https://www.fisheries.noaa.gov/resource/data/2018-assessment-walleye-pollock-stock-eastern-bering-sea), see Fig. 60)
 10. Cowcod, Pacific FMC, 2019 ([link here](https://www.pcouncil.org/wp-content/uploads/2019/10/Cowcod_Assessment_2019-10-24.pdf), see Fig. 18)
 11. Pacific cod in Gulf of Alaska, North Pacific FMC, 2019 ([link here](https://www.afsc.noaa.gov/refm/stocks/plan_team/2019/GOApollock.pdf), see Fig. 1A.8)
+12. Walleye pollock in Bering Sea, North Pacific FMC, 2019 ([link here](https://www.afsc.noaa.gov/refm/stocks/plan_team/2019/EBSPollock.pdf), see Fig. 17-18, 25-29, 32, 59-66)
 
 ### Used in ecosystem assessment or report
 1.  Eastern Bering Sea ecosystem status report for forage fishes, groundfishes, jellyfish, and salmons (4 separate contributions), NPFMC, 2017 (Yasumiishi et al.) ([link here](https://www.afsc.noaa.gov/ABL/EMA/EMA_BASIS.php))
