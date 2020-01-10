@@ -12,7 +12,7 @@ I would love to keep track of stock assessments, reports, and papers that either
 8. Pacific Ocean perch, Pacific FMC, 2017 ([link here](https://www.pcouncil.org/wp-content/uploads/2018/01/PacificOceanPerch2017_Assessment_Final.pdf))
 9.  Arrowtooth flounder, Pacific FMC, 2017 ([link here](https://www.pcouncil.org/wp-content/uploads/2017/12/2017_Arrowtooth_Flounder_Update-20Dec2017.pdf))
 10. Albacore tuna, Secretariat of the Pacific Commission, 2018 ([link here](https://www.wcpfc.int/node/31182))
-11. The 2017 assessment of Snoek (<i>Thyrsites atun</i>) for the South African linefishery, 2017 ([link here](https://www.researchgate.net/publication/338491001_THE_2017_ASSESSMENT_OF_SNOEK_THYRSITES_ATUN_FOR_THE_SOUTH_AFRICAN_LINEFISHERY))
+11. The 2017 assessment of Snoek (<i>Thyrsites atun</i>) for the South African linefishery, 2017 ([link here](https://www.researchgate.net/publication/338491001_THE_2017_ASSESSMENT_OF_SNOEK_THYRSITES_ATUN_FOR_THE_SOUTH_AFRICAN_LINEFISHERY), see Fig 2.)
 12. Northern shrimp, New England FMC, 2018 ([link here](http://www.asmfc.org/uploads/file/5bc798aaNShrimpBenchmarkAssessment_PeerReviewReport_2018_web.pdf), see Fig. 3.4-3.6)
 13. Northern rockfish, North Pacific FMC, 2018 ([link here](https://www.afsc.noaa.gov/REFM/Docs/2018/GOA/GOAnork.pdf), see e.g., pg. 20-21)
 14. Lophius budegassa, ICES, 2019 ([link here](http://www.ices.dk/sites/pub/Publication%20Reports/Expert%20Group%20Report/Fisheries%20Resources%20Steering%20Group/2019/WGBIE/01%20WGBIE%202019.pdf), see e.g., Fig. 3.3.5 on pg. 74)
@@ -23,8 +23,8 @@ I would love to keep track of stock assessments, reports, and papers that either
 19. Sablefish, Pacific FMC, 2019 ([link here](https://www.pcouncil.org/wp-content/uploads/2019/10/sablefish_20191022.pdf), Fig. 5-6, 12-13, 19-20, 23-24, 27-28, A7)
 20. Widow, Pacific FMC, 2019 ([link here](https://www.pcouncil.org/wp-content/uploads/2019/10/2019WidowUpdate_final_clean.pdf), Fig. 11-12, E1)
 21. Pacific cod in Bering Sea, North Pacific FMC, 2019 ([link here](https://www.afsc.noaa.gov/refm/stocks/plan_team/2019/EBSpcod.pdf), see Fig. 2.6-2.7, 2.11)
-22. Assessment of soupfin shark <i>Galeorhinus galeus</i> in South Africa, 2019. ([link here](https://www.researchgate.net/publication/338491033_First_comprehensive_assessment_of_soupfin_shark_Galeorhinus_galeus_in_South_Africa))
-23. Assessment of smoothhound <i>Mustelus mustelus</i> in South Africa, 2019. ([link here](https://www.researchgate.net/publication/338491221_Assessment_of_smoothhound_shark_Mustelus_mustelus_in_South_Africa))
+22. Assessment of soupfin shark <i>Galeorhinus galeus</i> in South Africa, 2019. ([link here](https://www.researchgate.net/publication/338491033_First_comprehensive_assessment_of_soupfin_shark_Galeorhinus_galeus_in_South_Africa),see Section 2.1.4, Fig. 4a)
+23. Assessment of smoothhound <i>Mustelus mustelus</i> in South Africa, 2019. ([link here](https://www.researchgate.net/publication/338491221_Assessment_of_smoothhound_shark_Mustelus_mustelus_in_South_Africa), see Section 2.1.4, Fig. 4a)
 
 
 ### Explored and documented in assessment report
