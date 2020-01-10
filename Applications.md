@@ -23,8 +23,8 @@ I would love to keep track of stock assessments, reports, and papers that either
 19. Sablefish, Pacific FMC, 2019 ([link here](https://www.pcouncil.org/wp-content/uploads/2019/10/sablefish_20191022.pdf), Fig. 5-6, 12-13, 19-20, 23-24, 27-28, A7)
 20. Widow, Pacific FMC, 2019 ([link here](https://www.pcouncil.org/wp-content/uploads/2019/10/2019WidowUpdate_final_clean.pdf), Fig. 11-12, E1)
 21. Pacific cod in Bering Sea, North Pacific FMC, 2019 ([link here](https://www.afsc.noaa.gov/refm/stocks/plan_team/2019/EBSpcod.pdf), see Fig. 2.6-2.7, 2.11)
-22. First comprehensive assessment of soupfin shark <i>Galeorhinus galeus</i> in South Africa, 2019. ([link here](https://www.researchgate.net/publication/338491033_First_comprehensive_assessment_of_soupfin_shark_Galeorhinus_galeus_in_South_Africa))
-23. First comprehensive assessment of soupfin shark <i>Galeorhinus galeus</i> in South Africa, 2019. ([link here](https://www.researchgate.net/publication/338491033_First_comprehensive_assessment_of_soupfin_shark_Galeorhinus_galeus_in_South_Africa))
+22. Assessment of soupfin shark <i>Galeorhinus galeus</i> in South Africa, 2019. ([link here](https://www.researchgate.net/publication/338491033_First_comprehensive_assessment_of_soupfin_shark_Galeorhinus_galeus_in_South_Africa))
+23. Assessment of smoothhound <i>Mustelus mustelus</i> in South Africa, 2019. ([link here](https://www.researchgate.net/publication/338491221_Assessment_of_smoothhound_shark_Mustelus_mustelus_in_South_Africa))
 
 
 ### Explored and documented in assessment report
