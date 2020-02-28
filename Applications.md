@@ -60,6 +60,8 @@ FISHERY FOR YELLOWFIN TUNA IN THE EASTERN PACIFIC OCEAN. 2018.  Available at: ht
 7. Durcharme-Barth, N., Pilling, G. Background analyses for the 2019 stock assessment of SW Pacific striped marlin. 
 Western and Central Pacific Fisheries Commission, SA-IP-07, 2019. Available at: https://www.wcpfc.int/node/42944 (i.e., Fig. 21
 8. Kinoshita, J., Aoki, Y., Ducharme-Barth, N. and Kiyofuji, H. 2019. Standardized catch per unit effort (CPUE) of skipjack tuna of the Japanese pole-and-line fisheries in the WCPO from 1972 to 2018. WCPFC-SC15-2019/SA-WP-14. ([link here](https://www.researchgate.net/profile/Nicholas_Ducharme-Barth/publication/335395678_Standardized_catch_per_unit_effort_CPUE_of_skipjack_tuna_of_the_Japanese_pole-and-line_fisheries_in_the_WCPO_from_1972_to_2018/links/5d636859458515d610253785/Standardized-catch-per-unit-effort-CPUE-of-skipjack-tuna-of-the-Japanese-pole-and-line-fisheries-in-the-WCPO-from-1972-to-2018.pdf), i.e., Fig. 11)
+9. Hashimoto, M., Tsukahara, Y., Fuji, T., Nakayama, I., Suyama, S., Naya, M., Oshima, K., Kai, M., 2019. Application of spatiotemporal model to fishery-independent survey data for Pacific saury (No. NPFC-2019-SSC PS05-WP17). North Pacific Fishery Commission.
+
 
 ### Peer-reviewed papers using `VAST` (or its precursors: `SpatialDeltaGLMM` and `SpatialDFA`)
 1.	Cao, J., Thorson, J.T., Richards, R.A., Chen, Y., 2017. Spatiotemporal index standardization improves the stock assessment of northern shrimp in the Gulf of Maine. Can. J. Fish. Aquat. Sci. 74, 1781–1793. https://doi.org/10.1139/cjfas-2016-0137
