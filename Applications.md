@@ -17,7 +17,7 @@ I would love to keep track of stock assessments, reports, and papers that either
 13. Northern rockfish, North Pacific FMC, 2018 ([link here](https://www.afsc.noaa.gov/REFM/Docs/2018/GOA/GOAnork.pdf), see e.g., pg. 20-21)
 14. Lophius budegassa, ICES, 2019 ([link here](http://www.ices.dk/sites/pub/Publication%20Reports/Expert%20Group%20Report/Fisheries%20Resources%20Steering%20Group/2019/WGBIE/01%20WGBIE%202019.pdf), see e.g., Fig. 3.3.5 on pg. 74)
 15. SW Striped Marlin, Western and Central Pacific Fisheries Commission, 2019 ([link here](https://www.researchgate.net/profile/Nicholas_Ducharme-Barth/publication/335395770_Stock_assessment_of_SW_Pacific_striped_marlin_in_the_WCPO/links/5d63643b92851c619d76f478/Stock-assessment-of-SW-Pacific-striped-marlin-in-the-WCPO.pdf), see Fig. 6) 
-16.  Big skate, Pacific FMC, 2019 ([link here](https://www.pcouncil.org/wp-content/uploads/2019/10/Big_Skate_2019_Oct21.pdf), see Fig. 9-11 and 13-18)
+16.  Big skate, Pacific FMC, 2019 ([link here](https://www.pcouncil.org/documents/2019/09/agenda-item-h-5-attachment-3-2.pdf/), see Fig. 9-11 and 13-18)
 17. Longnose skate, Pacific FMC, 2019 ([link here](https://www.pcouncil.org/documents/2019/10/stock-assessment-of-the-longnose-skate-beringraja-rhina-in-state-and-federal-waters-off-california-oregon-and-washington-v-october-21-2019.pdf/), see Fig. 21-25 and 37-40)
 18. Petrale, Pacific FMC, 2019 ([link here](https://www.pcouncil.org/wp-content/uploads/2019/10/Petrale_2019_Update_November_BB.pdf), see Fig. 8-11, 18-26)
 19. Sablefish, Pacific FMC, 2019 ([link here](https://www.pcouncil.org/wp-content/uploads/2019/10/sablefish_20191022.pdf), Fig. 5-6, 12-13, 19-20, 23-24, 27-28, A7)
