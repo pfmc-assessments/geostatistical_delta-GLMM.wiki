@@ -23,9 +23,10 @@ I would love to keep track of stock assessments, reports, and papers that either
 19. Sablefish, Pacific FMC, 2019 ([link here](https://www.pcouncil.org/wp-content/uploads/2019/10/sablefish_20191022.pdf), Fig. 5-6, 12-13, 19-20, 23-24, 27-28, A7)
 20. Widow, Pacific FMC, 2019 ([link here](https://www.pcouncil.org/wp-content/uploads/2019/10/2019WidowUpdate_final_clean.pdf), Fig. 11-12, E1)
 21. Pacific cod in Bering Sea, North Pacific FMC, 2019 ([link here](https://www.afsc.noaa.gov/refm/stocks/plan_team/2019/EBSpcod.pdf), see Fig. 2.6-2.7, 2.11)
-22. Assessment of soupfin shark <i>Galeorhinus galeus</i> in South Africa, 2019. ([link here](https://www.researchgate.net/publication/338491033_First_comprehensive_assessment_of_soupfin_shark_Galeorhinus_galeus_in_South_Africa),see Section 2.1.4, Fig. 4a)
-23. Assessment of smoothhound <i>Mustelus mustelus</i> in South Africa, 2019. ([link here](https://www.researchgate.net/publication/338491221_Assessment_of_smoothhound_shark_Mustelus_mustelus_in_South_Africa), see Section 2.1.4, Fig. 4a)
-
+22. Soupfin shark <i>Galeorhinus galeus</i> in South Africa, 2019. ([link here](https://www.researchgate.net/publication/338491033_First_comprehensive_assessment_of_soupfin_shark_Galeorhinus_galeus_in_South_Africa),see Section 2.1.4, Fig. 4a)
+23. Smoothhound <i>Mustelus mustelus</i> in South Africa, 2019. ([link here](https://www.researchgate.net/publication/338491221_Assessment_of_smoothhound_shark_Mustelus_mustelus_in_South_Africa), see Section 2.1.4, Fig. 4a)
+24. Yellowfin tuna in Western and Central Pacific Ocean, 2020. ([link here](https://www.researchgate.net/publication/343850084_Stock_assessment_of_yellowfin_tuna_in_the_western_and_central_Pacific_Ocean?channel=doi&linkId=5f449e92299bf13404f088c7&showFulltext=true))
+25. Bigeye tuna in Western and Central Pacific Ocean, 2020.  ([link here](https://www.researchgate.net/publication/343850076_SC16-SA-WP-03_2020_BET_stock_assessment_report_REV3?channel=doi&linkId=5f449d53a6fdcccc43fca8a0&showFulltext=true))
 
 ### Explored and documented in assessment report
 1. Walleye pollock in Eastern Bering Sea, North Pacific FMC, 2016 ([link here](https://www.afsc.noaa.gov/REFM/Docs/2016/EBSpollock.pdf), see Fig. 1.9)
@@ -66,6 +67,8 @@ Western and Central Pacific Fisheries Commission, SA-IP-07, 2019. Available at: 
 9. Hashimoto, M., Tsukahara, Y., Fuji, T., Nakayama, I., Suyama, S., Naya, M., Oshima, K., Kai, M., 2019. Application of spatiotemporal model to fishery-independent survey data for Pacific saury (No. NPFC-2019-SSC PS05-WP17). North Pacific Fishery Commission.
 10. Chang, S-K., Yuan, T-L., Liu, H-I. and Xu, H..  Abundance index of Taiwanese PBF fisheries based on traditional and spatiotemporal delta-generalized linear mixed models ISC Pacific bluefin tuna Working Group, International Scientific Committee for Tuna and Tuna-Like Species in the North Pacific Ocean (ISC). ISC/20/PBFWG-1/03. ([link here](http://isc.fra.go.jp/pdf/PBF/ISC20_PBF_1/ISC_20_PBFWG_03_SKChang_final.pdf))
 11. Ducharme-Barth, N., Vincent, M., 2020. Analysis of Pacific-wide operational longline dataset for bigeye and yellowfin tuna catch-per-unit-effort (CPUE). Technical Report WCPFC-SC16-2020/SC16-SA-IP-07
+12. Vidal, T., Hamer, P., 2020. Developing yellowfin tuna recruitment indices from drifting FAD purse seine catch and effort data.
+13. Vidal, T., Hamer, P., Escalle, L., Pilling, G., 2020. Assessing trends in skipjack tuna abundance from purse seine catch and effort data in the WCPO.
 
 
 ### Peer-reviewed papers using `VAST` (or its precursors: `SpatialDeltaGLMM` and `SpatialDFA`)
