@@ -1,7 +1,9 @@
 ### Overview
 I would love to keep track of stock assessments, reports, and papers that either used or explored using `SpatialDeltGLMM` or `VAST`, to help make decisions about investment in maintaining and improving the software.  Some documents listed below used code that was branched from `SpatialDeltGLMM` or `VAST` and is now independently maintained. 
 
-### Used and documented as base case for a stock assessment
+### Used in stock assessment
+I first list instances where VAST (or its precursors) was used and documented as base case for a stock assessment
+
 1. Canary rockfish, Pacific FMC, 2015 ([link here](http://www.pcouncil.org/wp-content/uploads/2015/05/D8_Att1_Canary_2015_FULL-E-Only_JUN2015BB.pdf))
 2. Darkblotched rockfish, Pacific FMC, 2015 ([link here](http://www.pcouncil.org/wp-content/uploads/2016/04/Darkblotched_2015_Assessment_Final.pdf))
 3. Dusky rockfish, North Pacific FMC, 2015 ([link here](https://www.afsc.noaa.gov/REFM/Docs/2015/GOAdusky.pdf))
@@ -71,7 +73,9 @@ Western and Central Pacific Fisheries Commission, SA-IP-07, 2019. Available at: 
 13. Vidal, T., Hamer, P., Escalle, L., Pilling, G., 2020. Assessing trends in skipjack tuna abundance from purse seine catch and effort data in the WCPO.
 
 
-### Peer-reviewed papers using `VAST` (or its precursors: `SpatialDeltaGLMM` and `SpatialDFA`)
+### Journal articles
+Finally, I list instances of peer-reviewed journal articles using `VAST` (or its precursors: `SpatialDeltaGLMM` and `SpatialDFA`)
+
 1.	Cao, J., Thorson, J.T., Richards, R.A., Chen, Y., 2017. Spatiotemporal index standardization improves the stock assessment of northern shrimp in the Gulf of Maine. Can. J. Fish. Aquat. Sci. 74, 1781–1793. https://doi.org/10.1139/cjfas-2016-0137
 
 2.	Carroll, G., Holsman, K.K., Brodie, S., Thorson, J.T., Hazen, E.L., Bograd, S.J., Haltuch, M.A., Kotwicki, S., Samhouri, J., Spencer, P., Willis‐Norton, E., Selden, R.L., 2019. A review of methods for quantifying spatial predator–prey overlap. Glob. Ecol. Biogeogr. 28, 1561–1577. https://doi.org/10.1111/geb.12984
