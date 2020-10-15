@@ -71,6 +71,7 @@ Western and Central Pacific Fisheries Commission, SA-IP-07, 2019. Available at: 
 11. Ducharme-Barth, N., Vincent, M., 2020. Analysis of Pacific-wide operational longline dataset for bigeye and yellowfin tuna catch-per-unit-effort (CPUE). Technical Report WCPFC-SC16-2020/SC16-SA-IP-07
 12. Vidal, T., Hamer, P., 2020. Developing yellowfin tuna recruitment indices from drifting FAD purse seine catch and effort data.
 13. Vidal, T., Hamer, P., Escalle, L., Pilling, G., 2020. Assessing trends in skipjack tuna abundance from purse seine catch and effort data in the WCPO.
+14. Sawada, K., Okuda, T., 2020. Spatial modeling of bycatch patterns for research fishing operations in Subarea 48.6 using VAST. CCAMLR.
 
 
 ### Journal articles
