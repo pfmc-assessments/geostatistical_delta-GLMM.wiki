@@ -54,6 +54,7 @@ I first list instances where VAST (or its precursors) was used and documented as
 5. Eastern Bering Sea ecosystem status report for copepods (1 contribution), NPFMC, 2020 (Yasumiishi et al.) ([link here](https://archive.fisheries.noaa.gov/afsc/refm/stocks/plan_team/2020/EBSecosys.pdf), see Fig. 60/61; pg. 109/110)
 
 ### Used in climate assessment or report
+1.  NOAA Arctic Report Card, 2019.  Comparison of Near-bottom Fish Densities Show Rapid Community and Population Shifts in Bering and Barents Seas ([link here](https://arctic.noaa.gov/Report-Card/Report-Card-2019/ArtMID/7916/ArticleID/845/Comparison-of-Near-bottom-Fish-Densities-Show-Rapid-Community-and-Population-Shifts-in-Bering-and-Barents-Seas), see Fig. 3)
 1.  American Meteorological Society, State of the Climate in 2020.  Chapter 5, Arctic ([link here](https://www.ametsoc.org/index.cfm/ams/publications/bulletin-of-the-american-meteorological-society-bams/state-of-the-climate/), see Fig. SB5.1)
 
 ### Tech memos or white-papers
