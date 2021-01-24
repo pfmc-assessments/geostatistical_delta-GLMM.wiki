@@ -75,7 +75,7 @@ Western and Central Pacific Fisheries Commission, SA-IP-07, 2019. Available at: 
 12. Vidal, T., Hamer, P., 2020. Developing yellowfin tuna recruitment indices from drifting FAD purse seine catch and effort data.
 13. Vidal, T., Hamer, P., Escalle, L., Pilling, G., 2020. Assessing trends in skipjack tuna abundance from purse seine catch and effort data in the WCPO.
 14. Sawada, K., Okuda, T., 2020. Spatial modeling of bycatch patterns for research fishing operations in Subarea 48.6 using VAST. CCAMLR.
-
+15. Hsu, J., Chang, Y.-J., 2021. CPUE standardization of blue marlin (Makaira nigricans) for the Taiwanese distant-water tuna longline fishery in the Pacific Ocean during 1971-2019 (No. ISC/20/BILLWG-03/03). Institute of Oceanography, National Taiwan University, Taipei, Taiwan.
 
 ### Journal articles
 Finally, I list instances of peer-reviewed journal articles using `VAST` (or its precursors: `SpatialDeltaGLMM` and `SpatialDFA`)
