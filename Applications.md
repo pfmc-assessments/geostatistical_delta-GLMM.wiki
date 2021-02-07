@@ -27,8 +27,12 @@ I first list instances where VAST (or its precursors) was used and documented as
 21. Pacific cod in Bering Sea, North Pacific FMC, 2019 ([link here](https://www.afsc.noaa.gov/refm/stocks/plan_team/2019/EBSpcod.pdf), see Fig. 2.6-2.7, 2.11)
 22. Soupfin shark <i>Galeorhinus galeus</i> in South Africa, 2019. ([link here](https://www.researchgate.net/publication/338491033_First_comprehensive_assessment_of_soupfin_shark_Galeorhinus_galeus_in_South_Africa),see Section 2.1.4, Fig. 4a)
 23. Smoothhound <i>Mustelus mustelus</i> in South Africa, 2019. ([link here](https://www.researchgate.net/publication/338491221_Assessment_of_smoothhound_shark_Mustelus_mustelus_in_South_Africa), see Section 2.1.4, Fig. 4a)
+13. Walleye pollock in Bering Sea, North Pacific FMC, 2019 ([link here](https://www.afsc.noaa.gov/refm/stocks/plan_team/2019/EBSPollock.pdf), see Fig. 17-18, 25-29, 32, 59-66)
 24. Yellowfin tuna in Western and Central Pacific Ocean, 2020. ([link here](https://www.researchgate.net/publication/343850084_Stock_assessment_of_yellowfin_tuna_in_the_western_and_central_Pacific_Ocean?channel=doi&linkId=5f449e92299bf13404f088c7&showFulltext=true))
 25. Bigeye tuna in Western and Central Pacific Ocean, 2020.  ([link here](https://www.researchgate.net/publication/343850076_SC16-SA-WP-03_2020_BET_stock_assessment_report_REV3?channel=doi&linkId=5f449d53a6fdcccc43fca8a0&showFulltext=true))
+26. Pacific cod in Bering Sea, North Pacific FMC, 2020 ([link here](https://apps-afsc.fisheries.noaa.gov/refm/docs/2020/EBSpcod.pdf), see e.g., 2.7-2.8)
+27. Walleye pollock in Bering Sea, North Pacific FMC, 2020 ([link here](https://apps-afsc.fisheries.noaa.gov/refm/docs/2020/EBSPollock.pdf), see e.g. Fig. 34-36)
+28. Dusky rockfish in the Gulf of Alaska, North Pacific FMC, 2020 ([link here](https://apps-afsc.fisheries.noaa.gov/refm/docs/2020/GOAdusky.pdf), see e.g., Fig. 12.4)
 
 ### Explored and documented in assessment report
 1. Walleye pollock in Eastern Bering Sea, North Pacific FMC, 2016 ([link here](https://www.afsc.noaa.gov/REFM/Docs/2016/EBSpollock.pdf), see Fig. 1.9)
@@ -44,7 +48,7 @@ I first list instances where VAST (or its precursors) was used and documented as
 11. Cowcod, Pacific FMC, 2019 ([link here](https://www.pcouncil.org/wp-content/uploads/2019/10/Cowcod_Assessment_2019-10-24.pdf), see Fig. 18)
 12. Hake complex in South Africa: Estimating changes in survey catchability q for OMP robustness tests. ([link here](https://www.researchgate.net/publication/338505515_A_state-space_approach_to_approximate_changes_trawl_survey_catchability_for_Merluccius_paradoxus_and_M_capensis), p.
 12. Pacific cod in Gulf of Alaska, North Pacific FMC, 2019 ([link here](https://www.afsc.noaa.gov/refm/stocks/plan_team/2019/GOApollock.pdf), see Fig. 1A.8)
-13. Walleye pollock in Bering Sea, North Pacific FMC, 2019 ([link here](https://www.afsc.noaa.gov/refm/stocks/plan_team/2019/EBSPollock.pdf), see Fig. 17-18, 25-29, 32, 59-66)
+13. Yellowfin sole in the Bering Sea, North Pacific FMC, 2020 ([link here](https://apps-afsc.fisheries.noaa.gov/refm/docs/2020/BSAIyfin.pdf), see e.g., 4.25)
 
 ### Used in ecosystem assessment or report
 1.  Eastern Bering Sea ecosystem status report for forage fishes, groundfishes, jellyfish, and salmons (4 separate contributions), NPFMC, 2017 (Yasumiishi et al.) ([link here](https://www.afsc.noaa.gov/ABL/EMA/EMA_BASIS.php))
