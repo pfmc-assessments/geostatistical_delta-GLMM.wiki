@@ -33,6 +33,7 @@ I first list instances where VAST (or its precursors) was used and documented as
 26. Pacific cod in Bering Sea, North Pacific FMC, 2020 ([link here](https://apps-afsc.fisheries.noaa.gov/refm/docs/2020/EBSpcod.pdf), see e.g., 2.7-2.8)
 27. Walleye pollock in Bering Sea, North Pacific FMC, 2020 ([link here](https://apps-afsc.fisheries.noaa.gov/refm/docs/2020/EBSPollock.pdf), see e.g. Fig. 34-36)
 28. Dusky rockfish in the Gulf of Alaska, North Pacific FMC, 2020 ([link here](https://apps-afsc.fisheries.noaa.gov/refm/docs/2020/GOAdusky.pdf), see e.g., Fig. 12.4)
+29. Northern rockfish in the Gulf of Alaska, North Pacific FMC, 2020 ([link here](https://apps-afsc.fisheries.noaa.gov/refm/docs/2020/GOAnork.pdf), see e.g. Fig. 10-4)
 
 ### Explored and documented in assessment report
 1. Walleye pollock in Eastern Bering Sea, North Pacific FMC, 2016 ([link here](https://www.afsc.noaa.gov/REFM/Docs/2016/EBSpollock.pdf), see Fig. 1.9)
@@ -49,6 +50,7 @@ I first list instances where VAST (or its precursors) was used and documented as
 12. Hake complex in South Africa: Estimating changes in survey catchability q for OMP robustness tests. ([link here](https://www.researchgate.net/publication/338505515_A_state-space_approach_to_approximate_changes_trawl_survey_catchability_for_Merluccius_paradoxus_and_M_capensis), p.
 12. Pacific cod in Gulf of Alaska, North Pacific FMC, 2019 ([link here](https://www.afsc.noaa.gov/refm/stocks/plan_team/2019/GOApollock.pdf), see Fig. 1A.8)
 13. Yellowfin sole in the Bering Sea, North Pacific FMC, 2020 ([link here](https://apps-afsc.fisheries.noaa.gov/refm/docs/2020/BSAIyfin.pdf), see e.g., 4.25)
+14. Pacific cod in the Gulf of Alaska, North Pacific FMC, 2020 ([link here](https://apps-afsc.fisheries.noaa.gov/refm/docs/2020/GOApcod.pdf), see e.g. Appendix Fig. 2.1.5a)
 
 ### Used in ecosystem assessment or report
 1.  Eastern Bering Sea ecosystem status report for forage fishes, groundfishes, jellyfish, and salmons (4 separate contributions), NPFMC, 2017 (Yasumiishi et al.) ([link here](https://www.afsc.noaa.gov/ABL/EMA/EMA_BASIS.php))
