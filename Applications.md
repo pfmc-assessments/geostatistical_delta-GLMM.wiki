@@ -34,6 +34,8 @@ I first list instances where VAST (or its precursors) was used and documented as
 27. Walleye pollock in Bering Sea, North Pacific FMC, 2020 ([link here](https://apps-afsc.fisheries.noaa.gov/refm/docs/2020/EBSPollock.pdf), see e.g. Fig. 34-36)
 28. Dusky rockfish in the Gulf of Alaska, North Pacific FMC, 2020 ([link here](https://apps-afsc.fisheries.noaa.gov/refm/docs/2020/GOAdusky.pdf), see e.g., Fig. 12.4)
 29. Northern rockfish in the Gulf of Alaska, North Pacific FMC, 2020 ([link here](https://apps-afsc.fisheries.noaa.gov/refm/docs/2020/GOAnork.pdf), see e.g. Fig. 10-4)
+30. Celtic Sea cod, haddock and whiting, ICES, 2020 ([link here](https://www.ices.dk/sites/pub/Publication%20Reports/Forms/DispForm.aspx?ID=37241), see e.g. Fig. 9-10)
+31. Celtic Sea plaice, ICES, 2020 ([link here](https://www.ices.dk/community/groups/Pages/WKWEST2021.aspx))
 
 ### Explored and documented in assessment report
 1. Walleye pollock in Eastern Bering Sea, North Pacific FMC, 2016 ([link here](https://www.afsc.noaa.gov/REFM/Docs/2016/EBSpollock.pdf), see Fig. 1.9)
@@ -84,6 +86,8 @@ Western and Central Pacific Fisheries Commission, SA-IP-07, 2019. Available at: 
 14. Sawada, K., Okuda, T., 2020. Spatial modeling of bycatch patterns for research fishing operations in Subarea 48.6 using VAST. CCAMLR.
 15. Hsu, J., Chang, Y.-J., 2021. CPUE standardization of blue marlin (Makaira nigricans) for the Taiwanese distant-water tuna longline fishery in the Pacific Ocean during 1971-2019 (No. ISC/20/BILLWG-03/03). Institute of Oceanography, National Taiwan University, Taipei, Taiwan.
 16. Manabe, A., Nishijima, S., Yukami, R., 2020. Review and update on fishery-independent and fishery-dependent indices of the chub mackerel of Japan (No. NPFC-2020-TWG CMSA03-WP03). North Pacific Fisheries Commission, Tokyo, Japan.
+17. ICES. 2020. ICES Workshop on evaluating survey information Celtic Sea gadoids (WKESIG).
+ICES Scientific Reports. 2:107. 26 pp. http://doi.org/10.17895/ices.pub.7574
 
 ### Journal articles
 Finally, I list instances of peer-reviewed journal articles using `VAST` (or its precursors: `SpatialDeltaGLMM` and `SpatialDFA`)
