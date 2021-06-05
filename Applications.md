@@ -88,6 +88,8 @@ Western and Central Pacific Fisheries Commission, SA-IP-07, 2019. Available at: 
 16. Manabe, A., Nishijima, S., Yukami, R., 2020. Review and update on fishery-independent and fishery-dependent indices of the chub mackerel of Japan (No. NPFC-2020-TWG CMSA03-WP03). North Pacific Fisheries Commission, Tokyo, Japan.
 17. ICES. 2020. ICES Workshop on evaluating survey information Celtic Sea gadoids (WKESIG).
 ICES Scientific Reports. 2:107. 26 pp. http://doi.org/10.17895/ices.pub.7574
+18. Yuan, T, Chang, S., Liu, H., and Huang, C. 2021.  ISC Pacific bluefin tuna Working Group, International Scientific Committee for Tuna and Tuna-Like Species in the North Pacific
+Ocean (ISC). http://isc.fra.go.jp/pdf/PBF/ISC21_PBF_1/ISC_21_PBFWG_1_03_Chang_rev.pdf, e.g., Fig. 9-14.
 
 ### Journal articles
 Finally, I list instances of peer-reviewed journal articles using `VAST` (or its precursors: `SpatialDeltaGLMM` and `SpatialDFA`)
