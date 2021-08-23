@@ -36,6 +36,10 @@ I first list instances where VAST (or its precursors) was used and documented as
 29. Northern rockfish in the Gulf of Alaska, North Pacific FMC, 2020 ([link here](https://apps-afsc.fisheries.noaa.gov/refm/docs/2020/GOAnork.pdf), see e.g. Fig. 10-4)
 30. Celtic Sea cod, haddock and whiting, ICES, 2020 ([link here](https://www.ices.dk/sites/pub/Publication%20Reports/Forms/DispForm.aspx?ID=37241), see e.g. Fig. 9-10)
 31. Celtic Sea plaice, ICES, 2020 ([link here](https://www.ices.dk/community/groups/Pages/WKWEST2021.aspx))
+32. Lingcod north, Pacific FMC, 2021
+33. Lingcod south, Pacific FMC, 2021
+34. Dover sole, Pacific FMC, 2021
+35. Spiny dogfish, Pacific FMC, 2021
 
 ### Explored and documented in assessment report
 1. Walleye pollock in Eastern Bering Sea, North Pacific FMC, 2016 ([link here](https://www.afsc.noaa.gov/REFM/Docs/2016/EBSpollock.pdf), see Fig. 1.9)
