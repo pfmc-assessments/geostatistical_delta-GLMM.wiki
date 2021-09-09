@@ -72,7 +72,7 @@ I first list instances where VAST (or its precursors) was used and documented as
 
 ### Tech memos or white-papers
 
-1.  Strasburger, Moss, Siwicke, Yasumiishi, Pinchuk, Fenske.  Eastern Gulf of Alaska Ecosystem Assessment, July through August 2017.  2018.  Available at: https://www.afsc.noaa.gov/publications/AFSC-TM/NOAA-TM-AFSC-367.pdf
+1.  Strasburger, Moss, Siwicke, Yasumiishi, Pinchuk, Fenske.  Eastern Gulf of Alaska Ecosystem Assessment, July through August 2017.  2018.  Available at: https://apps-afsc.fisheries.noaa.gov/Publications/AFSC-TM/NOAA-TM-AFSC-367.pdf
 2.  Xu, Lennert-Cody, Maunder, and Minte-Vera. SPATIOTEMPORAL DYNAMICS OF THE DOLPHIN-ASSOCIATED PURSE-SEINE
 FISHERY FOR YELLOWFIN TUNA IN THE EASTERN PACIFIC OCEAN. 2018.  Available at: https://www.iattc.org/Meetings/Meetings2018/SAC-09/PDFs/Docs/_English/SAC-09-09-EN_Spatial-tempora-modeling-of-yellowfin-CPUE-data.pdf
 3. Winker, H., Thorson, J.T., Fairweather, T., Leslie, R., Durholtz, D. (2017). Towards improving precision in South African demersal trawl survey indices using geostatistical GLMMs. International Stock Assessment Review Workshop, Cape Town. MARAM/IWS/2018/Hake/BG5. Available [here](https://www.researchgate.net/publication/338503263_Towards_improving_precision_in_South_African_demersal_trawl_survey_indices_using_geostatistical_GLMMs?_sg=ft0x6CkV15I8xIbw2hTKh2gGy2Q7IxuvxRGNlogbckoMnmjCfgOGH2mcwG-c1ouLNcWKAuurywIansKbkTFWI0nIfFiqgBscJ_oLLA-W.wtgpF0tQ_p8xIlM7R7rOpJNQCQP1zddJUgZ63tKLkT7FP5PNK0Qfot7anC1AUcUT_HWFnUqM3aG4c9WxVAcz6g)
