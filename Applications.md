@@ -40,6 +40,8 @@ I first list instances where VAST (or its precursors) was used and documented as
 33. Lingcod south, Pacific FMC, 2021
 34. Dover sole, Pacific FMC, 2021
 35. Spiny dogfish, Pacific FMC, 2021
+36. Walleye pollock in Bering Sea, North Pacific FMC, 2021 ([link here](https://apps-afsc.fisheries.noaa.gov/Plan_Team/2021/EBSPollock.pdf), see Fig. 1.16)
+37. Pacific cod in Bering Sea, North Pacific FMC, 20211 ([link here](https://apps-afsc.fisheries.noaa.gov/Plan_Team/2021/EBSpcod.pdf), e.g., Fig. 2.4)
 
 ### Explored and documented in assessment report
 1. Walleye pollock in Eastern Bering Sea, North Pacific FMC, 2016 ([link here](https://www.afsc.noaa.gov/REFM/Docs/2016/EBSpollock.pdf), see Fig. 1.9)
@@ -58,6 +60,7 @@ I first list instances where VAST (or its precursors) was used and documented as
 13. Yellowfin sole in the Bering Sea, North Pacific FMC, 2020 ([link here](https://apps-afsc.fisheries.noaa.gov/refm/docs/2020/BSAIyfin.pdf), see e.g., 4.25)
 14. Pacific cod in the Gulf of Alaska, North Pacific FMC, 2020 ([link here](https://apps-afsc.fisheries.noaa.gov/refm/docs/2020/GOApcod.pdf), see e.g. Appendix Fig. 2.1.5a)
 15.  Walleye pollock in the Gulf of Alaska, North Pacific FMC, 2020 ([link here](https://apps-afsc.fisheries.noaa.gov/refm/docs/2020/GOApollock.pdf), see e.g., Appendix Figure 1A.3a)
+16.  Yellowfin sole in Bering Sea, North Pacific FMC, 2021 ([link here](https://apps-afsc.fisheries.noaa.gov/Plan_Team/2021/BSAIyfin.pdf), see Fig. 4.29)
 
 ### Used in ecosystem assessment or report
 1.  Eastern Bering Sea ecosystem status report for forage fishes, groundfishes, jellyfish, and salmons (4 separate contributions), NPFMC, 2017 (Yasumiishi et al.) ([link here](https://www.afsc.noaa.gov/ABL/EMA/EMA_BASIS.php))
