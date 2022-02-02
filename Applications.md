@@ -68,6 +68,7 @@ I first list instances where VAST (or its precursors) was used and documented as
 3.  Eastern Bering Sea ecosystem status report for jellyfishes, groundfishes, and copepods (3 separate contributions), NPFMC, 2018 ([link here](https://www.afsc.noaa.gov/REFM/Docs/2018/BSAI/ecosysEBS.pdf), see Fig. 42/43/66/67; pg. 93/94/98)
 4. Eastern Bering Sea ecosystem status report for forage fish & groundfishes and copepods (2 separate contributions), NPFMC, 2019 (Yasumiishi et al., Eisner et al.) ([link here](https://archive.fisheries.noaa.gov/afsc/refm/stocks/plan_team/2019/EBSecosys.pdf), see Fig. 54/80/81; pg. 89/90/122/123)
 5. Eastern Bering Sea ecosystem status report for copepods (1 contribution), NPFMC, 2020 (Yasumiishi et al.) ([link here](https://archive.fisheries.noaa.gov/afsc/refm/stocks/plan_team/2020/EBSecosys.pdf), see Fig. 60/61; pg. 109/110)
+6. Ormseth, O.A., Yasumiishi, E., 2021. Status of forage species in the Bering Sea and Aleutian Islands region. Alsk. Fish. Sci. Cent. 1–47. ([link here](https://apps-afsc.fisheries.noaa.gov/Plan_Team/2021/BSAIforage.pdf), see Fig. 7)
 
 ### Used in climate assessment or report
 1.  NOAA Arctic Report Card, 2019.  Comparison of Near-bottom Fish Densities Show Rapid Community and Population Shifts in Bering and Barents Seas ([link here](https://arctic.noaa.gov/Report-Card/Report-Card-2019/ArtMID/7916/ArticleID/845/Comparison-of-Near-bottom-Fish-Densities-Show-Rapid-Community-and-Population-Shifts-in-Bering-and-Barents-Seas), see Fig. 3)
