@@ -102,6 +102,7 @@ ICES Scientific Reports. 2:107. 26 pp. http://doi.org/10.17895/ices.pub.7574
 Ocean (ISC). http://isc.fra.go.jp/pdf/PBF/ISC21_PBF_1/ISC_21_PBFWG_1_03_Chang_rev.pdf, e.g., Fig. 9-14.
 19. Sawada, K., Okuda, T., 2021. Progress on the spatial modeling of bycatch patterns for research fishing operations in Subarea 48.6 using VAST (No. WG-FSA-2021/48). CCAMLR, Hobart, Australia.
 20. Hansell, A., Hanke, A., Becker, S., Cadrin, S., Lauretta, M., Walter, J., Golet, W., Kerr, L., 2021. Development of a western large (> 177 cm) Atlantic bluefin tuna index of abundance based on Canadian and US rod and reel fisheries data. Collect Vol Sci Pap ICCAT 78, 438–453.
+21. Shinohara, N., Nishijima, S., Ichinokawa, M., Yukami, R., 2021. Standardizing monthly egg survey data as an abundance index for spawning stock biomass of chub mackerel in the Northwest Pacific (No. NPFC-2021-TWG CMSA04-WP04). North Pacific Fisheries Commission, Tokyo, Japan.
 
 ### Journal articles
 Finally, I list instances of peer-reviewed journal articles using `VAST` (or its precursors: `SpatialDeltaGLMM` and `SpatialDFA`)
