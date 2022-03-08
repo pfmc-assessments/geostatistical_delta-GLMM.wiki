@@ -61,6 +61,8 @@ I first list instances where VAST (or its precursors) was used and documented as
 14. Pacific cod in the Gulf of Alaska, North Pacific FMC, 2020 ([link here](https://apps-afsc.fisheries.noaa.gov/refm/docs/2020/GOApcod.pdf), see e.g. Appendix Fig. 2.1.5a)
 15.  Walleye pollock in the Gulf of Alaska, North Pacific FMC, 2020 ([link here](https://apps-afsc.fisheries.noaa.gov/refm/docs/2020/GOApollock.pdf), see e.g., Appendix Figure 1A.3a)
 16.  Yellowfin sole in Bering Sea, North Pacific FMC, 2021 ([link here](https://apps-afsc.fisheries.noaa.gov/Plan_Team/2021/BSAIyfin.pdf), see Fig. 4.29)
+17.  Northern rockfish in Gulf of Alaska, North Pacific FMC, 2021 ([link here](https://apps-afsc.fisheries.noaa.gov/refm/docs/2021/GOAnork.pdf), see Fig. 10-2)
+18.  Dusky rockfish in Gulf of Alaska, North Pacific FMC, 2021 ([link here](https://apps-afsc.fisheries.noaa.gov/refm/docs/2021/GOAdusky.pdf), see Fig. 12-2)
 
 ### Used in ecosystem assessment or report
 1.  Eastern Bering Sea ecosystem status report for forage fishes, groundfishes, jellyfish, and salmons (4 separate contributions), NPFMC, 2017 (Yasumiishi et al.) ([link here](https://www.afsc.noaa.gov/ABL/EMA/EMA_BASIS.php))
