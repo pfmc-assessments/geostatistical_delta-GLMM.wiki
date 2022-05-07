@@ -106,6 +106,7 @@ Ocean (ISC). http://isc.fra.go.jp/pdf/PBF/ISC21_PBF_1/ISC_21_PBFWG_1_03_Chang_re
 20. Hansell, A., Hanke, A., Becker, S., Cadrin, S., Lauretta, M., Walter, J., Golet, W., Kerr, L., 2021. Development of a western large (> 177 cm) Atlantic bluefin tuna index of abundance based on Canadian and US rod and reel fisheries data. Collect Vol Sci Pap ICCAT 78, 438–453.
 21. Shinohara, N., Nishijima, S., Ichinokawa, M., Yukami, R., 2021. Standardizing monthly egg survey data as an abundance index for spawning stock biomass of chub mackerel in the Northwest Pacific (No. NPFC-2021-TWG CMSA04-WP04). North Pacific Fisheries Commission, Tokyo, Japan.
 22. Hoyle, S.D., Charsley, A.R., Rudd, M.B., Crow, S.K., Thorson, J.T., 2021. Modelling approaches and data requirements for a spatiotemporal index-based assessment of longfin eels (No. 2021/58), New Zealand Fisheries Assessment Report. Fisheries New Zealand.
+23. Kai, M., 2022. Spatio-temporal model for CPUE standardization: Application to blue shark caught by longline of Japanese research and training vessels in the western and central North Pacific1 (No. ISC/21/SHARKWG-2/03). International Scientific Committee for Tuna and Tuna-like Species in the North Pacific Ocean.
 
 ### Journal articles
 Finally, I list instances of peer-reviewed journal articles using `VAST` (or its precursors: `SpatialDeltaGLMM` and `SpatialDFA`)
