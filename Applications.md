@@ -110,6 +110,8 @@ Ocean (ISC). http://isc.fra.go.jp/pdf/PBF/ISC21_PBF_1/ISC_21_PBFWG_1_03_Chang_re
 23. Kai, M., 2022. Spatio-temporal model for CPUE standardization: Application to blue shark caught by longline of Japanese research and training vessels in the western and central North Pacific1 (No. ISC/21/SHARKWG-2/03). International Scientific Committee for Tuna and Tuna-like Species in the North Pacific Ocean.
 24. Gruss, A., Moore, B.R., Pinkerton, M.H., Devine, J.A., 2022. Using VAST (vector autoregressive spatio–temporal) models to predict spatio–temporal changes in macrourid by-catch in the Ross Sea region Antarctic toothfish (Dissostichus mawsoni) fishery: Methods and preliminary results (No. WG-SAM-2022/15). CCAMLR.
 25. Akia, S., Guery, L., Grande, M., Kaplan, D., Pascual, P., Ramos, M.L., Uranga, J., Abascal, F., Santiago, J., Merino, G., 2022. European purse seiners cpue standardization of eastern atlantic skipjack caught under non-owned dfads using the vast methodology. Collect Vol Sci Pap ICCAT 79, 210–221.
+26. Sawada, K., Gruss, A., Okuda, T., 2022. Update on the VAST (vector autoregressive spatio-temporal) modelling of grenadier relative abundance in Subarea 48.6 (No. WG-FSA-2022/33). CCAMLR.
+27. Gruss, A., Moore, B.R., Pinkerton, M.H., Devine, J.A., 2022a. Using VAST (vector autoregressive spatio–temporal) models to predict spatio–temporal changes in macrourid by-catch in the Ross Sea region Antarctic toothfish (Dissostichus mawsoni) fishery: Methods and preliminary results (No. WG-SAM-2022/15). CCAMLR.
 
 ### Journal articles
 Finally, I list instances of peer-reviewed journal articles using `VAST` (or its precursors: `SpatialDeltaGLMM` and `SpatialDFA`)
